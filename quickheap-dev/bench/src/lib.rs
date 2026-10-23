@@ -3,6 +3,7 @@
 use workloads::{CountComparisons, CountingHeapT, Elem};
 pub mod graph_workloads;
 pub mod workloads;
+pub mod fixture;
 
 pub mod impls;
 
