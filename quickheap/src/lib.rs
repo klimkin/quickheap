@@ -217,14 +217,18 @@ impl<T: ElemT + Default, S: simd::SimdElem<T>, P: VecPivotStrategy<T>, const OPT
 
         // Split the current layer as long as it is too large.
         if self.buckets[self.pivots.len()].len() > Self::N {
-            while self.buckets[self.pivots.len()].len() > Self::N {
-                self.partition();
-            }
+            if OPTS & OPT_COLD_TERMINAL != 0 {
+                self.refill_terminal();
+            } else {
+                while self.buckets[self.pivots.len()].len() > Self::N {
+                    self.partition();
+                }
 
-            // Sort final layer decreasing.
-            if !SIMD_MIN_UNSORTED {
-                let layer = &mut self.buckets[self.pivots.len()];
-                layer.sort_unstable_by_key(|&x| std::cmp::Reverse(x));
+                // Sort final layer decreasing.
+                if !SIMD_MIN_UNSORTED {
+                    let layer = &mut self.buckets[self.pivots.len()];
+                    layer.sort_unstable_by_key(|&x| std::cmp::Reverse(x));
+                }
             }
         }
 
@@ -256,6 +260,19 @@ impl<T: ElemT + Default, S: simd::SimdElem<T>, P: VecPivotStrategy<T>, const OPT
         self.size -= 1;
 
         Some(min)
+    }
+
+    /// The `OPT_COLD_TERMINAL` copy of the split-and-sort block in `pop`.
+    #[inline(never)]
+    fn refill_terminal(&mut self) {
+        while self.buckets[self.pivots.len()].len() > Self::N {
+            self.partition();
+        }
+
+        if !SIMD_MIN_UNSORTED {
+            let layer = &mut self.buckets[self.pivots.len()];
+            layer.sort_unstable_by_key(|&x| std::cmp::Reverse(x));
+        }
     }
 
     #[inline(never)]
