@@ -63,8 +63,12 @@ impl<
     }
 }
 
-impl<T: ElemT + workloads::Elem + Default, S: quickheap::simd::SimdElem<T>, P: VecPivotStrategy<T>>
-    Heap<T> for quickheap::SimdQuickHeap<T, S, P>
+impl<
+    T: ElemT + workloads::Elem + Default,
+    S: quickheap::simd::SimdElem<T>,
+    P: VecPivotStrategy<T>,
+    const OPTS: u32,
+> Heap<T> for quickheap::SimdQuickHeap<T, S, P, OPTS>
 {
     type CountedType = workloads::CountComparisons<T>;
     type CountedHeap = NoHeap;
