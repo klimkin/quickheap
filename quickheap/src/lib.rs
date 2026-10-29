@@ -98,14 +98,29 @@ use crate::decrease_key::DecreaseKeyStrategy;
 use crate::decrease_key::NoDecreaseKey;
 use crate::{partitioning::VecPartitioning, pivots::MedianOfM, pivots::VecPivotStrategy};
 
+/// `OPTS` bit: push below the smallest pivot straight into the terminal layer.
+pub const OPT_TERMINAL_SHORTCUT: u32 = 1;
+/// `OPTS` bit: refill the terminal layer in a separate, never-inlined function.
+pub const OPT_COLD_TERMINAL: u32 = 2;
+/// `OPTS` bit: one popcount per partitioned vector instead of two.
+pub const OPT_ONE_COUNT: u32 = 4;
+/// `OPTS` bit: stop the SIMD pivot scan at the first chunk with a pivot `<= t`.
+pub const OPT_SCAN_EARLY_EXIT: u32 = 8;
+/// `OPTS` bit: sort terminal layers of 9..=16 keys with a bitonic network.
+pub const OPT_SORT_NETWORK: u32 = 16;
+
 /// The key-only SimdQuickHeap implementation
 ///
 /// - `T`: the element type: `u32`, `i32`, `u64`, or `i64`.
 /// - `S`: an optional tag to select the SIMD backend: [`Avx2`], [`Avx512`], or [`Neon`].
+/// - `P`: the pivot strategy.
+/// - `OPTS`: a bitwise OR of the `OPT_*` constants selecting experimental variants.
+///   The default 0 is the reference algorithm.
 pub struct SimdQuickHeap<
     T: ElemT,
     S: simd::SimdElem<T> = Simd,
     P: VecPivotStrategy<T> = MedianOfM<3>,
+    const OPTS: u32 = 0,
 > {
     /// A decreasing array of the pivots for all layers.
     /// buckets[i] >= pivots[i] >= buckets[i+1]
@@ -128,8 +143,8 @@ pub struct SimdQuickHeap<
 }
 
 /// Return a default instance with plenty (128) layers of empty buckets.
-impl<T: ElemT + Default, S: simd::SimdElem<T>, P: VecPivotStrategy<T>> Default
-    for SimdQuickHeap<T, S, P>
+impl<T: ElemT + Default, S: simd::SimdElem<T>, P: VecPivotStrategy<T>, const OPTS: u32> Default
+    for SimdQuickHeap<T, S, P, OPTS>
 {
     fn default() -> Self {
         Self {
@@ -142,7 +157,9 @@ impl<T: ElemT + Default, S: simd::SimdElem<T>, P: VecPivotStrategy<T>> Default
     }
 }
 
-impl<T: ElemT + Default, S: simd::SimdElem<T>, P: VecPivotStrategy<T>> SimdQuickHeap<T, S, P> {
+impl<T: ElemT + Default, S: simd::SimdElem<T>, P: VecPivotStrategy<T>, const OPTS: u32>
+    SimdQuickHeap<T, S, P, OPTS>
+{
     const N: usize = 16;
 
     /// Return the total capacity over all buckets.
