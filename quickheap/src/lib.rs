@@ -179,7 +179,13 @@ impl<T: ElemT + Default, S: simd::SimdElem<T>, P: VecPivotStrategy<T>, const OPT
 
     /// Push `t` onto the priority queue.
     pub fn push(&mut self, t: T) {
-        let target_layer = simd::push_position::<T, S>(&self.pivots, t);
+        // Pivots decrease, so t below the last pivot is below all of them.
+        let target_layer =
+            if OPTS & OPT_TERMINAL_SHORTCUT != 0 && self.pivots.last().is_none_or(|&p| t < p) {
+                self.pivots.len()
+            } else {
+                simd::push_position::<T, S>(&self.pivots, t)
+            };
 
         let layer = &mut self.buckets[target_layer];
 
