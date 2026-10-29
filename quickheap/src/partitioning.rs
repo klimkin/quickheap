@@ -30,6 +30,18 @@ impl<T: ElemT, S: simd::SimdElem<T>> VecPartitioning<T, S> {
         pivot: T,
         pivot_pos: usize,
     ) {
+        Self::partition_with::<MODE, false>(cur_layer, next_layer, pivot, pivot_pos)
+    }
+
+    #[inline]
+    /// `partition` with the `ONE_COUNT` variant flag: a backend may derive the
+    /// `cur` count from the `next` count instead of a second popcount.
+    pub fn partition_with<const MODE: usize, const ONE_COUNT: bool>(
+        cur_layer: &mut Vec<T>,
+        next_layer: &mut Vec<T>,
+        pivot: T,
+        pivot_pos: usize,
+    ) {
         assert!(next_layer.is_empty(), "destination layer must be empty");
         let n = cur_layer.len();
 
@@ -54,7 +66,7 @@ impl<T: ElemT, S: simd::SimdElem<T>> VecPartitioning<T, S> {
 
         for i in (0..n2).step_by(S::L) {
             unsafe {
-                S::partition_fast::<MODE>(
+                S::partition_fast::<MODE, ONE_COUNT>(
                     S::simd_from_ptr(cur_layer_ptr.add(i)),
                     threshold,
                     pivot_pos,
@@ -68,7 +80,7 @@ impl<T: ElemT, S: simd::SimdElem<T>> VecPartitioning<T, S> {
 
         if n2 < n {
             unsafe {
-                S::partition_slow::<MODE>(
+                S::partition_slow::<MODE, ONE_COUNT>(
                     S::simd_from_ptr(cur_layer_ptr.add(n2)),
                     S::splat(S::from_usize(n - n2)),
                     threshold,

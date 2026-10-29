@@ -304,9 +304,15 @@ impl<T: ElemT + Default, S: simd::SimdElem<T>, P: VecPivotStrategy<T>, const OPT
         // Clear the next layer
         next_layer.clear();
 
-        VecPartitioning::<T, S>::partition::<{ simd::SPLIT_PIVOTS_CUR_AND_NEXT }>(
-            cur_layer, next_layer, pivot, pivot_pos,
-        );
+        if OPTS & OPT_ONE_COUNT != 0 {
+            VecPartitioning::<T, S>::partition_with::<{ simd::SPLIT_PIVOTS_CUR_AND_NEXT }, true>(
+                cur_layer, next_layer, pivot, pivot_pos,
+            );
+        } else {
+            VecPartitioning::<T, S>::partition_with::<{ simd::SPLIT_PIVOTS_CUR_AND_NEXT }, false>(
+                cur_layer, next_layer, pivot, pivot_pos,
+            );
+        }
 
         debug_assert!(next_layer.len() + cur_layer.len() == n);
 
