@@ -3,6 +3,7 @@ import matplotlib.patches as mpatches
 import matplotlib.pyplot as plt
 import matplotlib.ticker as ticker
 from matplotlib.colors import to_hex
+import os
 import re
 import numpy as np
 import pandas as pd
@@ -10,8 +11,29 @@ import sys
 
 benchname = sys.argv[1]
 use_hatching = "--no-hatch" not in sys.argv[2:]
+# --workloads=A,B limits the line plot to these workloads (the README plot
+# shows only MonotoneConstantSize).
+workloads_arg = next(
+    (a.split("=", 1)[1].split(",") for a in sys.argv[2:] if a.startswith("--workloads=")),
+    None,
+)
 
 df = pd.read_csv(f"data/{benchname}.csv")
+os.makedirs("plots", exist_ok=True)
+# The quickheap-dev research heap is not part of the published comparison.
+df = df[~df["heap"].str.startswith("quickheap_dev::")]
+
+# SimdQuickHeap<T, S, OPTS> rows: variant flags per OPTS value (see
+# quickheap/src/lib.rs) and the line colour that sets them apart from the
+# black baseline.
+opts_flags = {"201": "A1+A4+A6+A7", "217": "A1+A4+A5+A6+A7"}
+opts_colour = {"201": "#00979d", "217": "#b5179e"}
+
+
+def opts_of(name):
+    # SimdQuickHeap<T, S, P, OPTS>; the default spelling SimdQuickHeap<T> is OPTS 0.
+    m = re.search(r"SimdQuickHeap<T, .*, (\d+)>$", name)
+    return m[1] if m and m[1] != "0" else None
 
 # Shorten heap names
 df["name"] = df["heap"]
@@ -126,6 +148,9 @@ type_colour["SimdQuickHeap"] = "black"
 
 
 def rewrite_legend(s):
+    opts = opts_of(s)
+    if opts:
+        return f"SimdQuickHeap {opts_flags.get(opts, 'OPTS ' + opts)}"
     s = re.sub("<T>", "", s)
     s = re.sub("DaryHeapOrx<T, 8>", "Orx-8-aryHeap", s)
     s = re.sub("LinearScan", "L", s)
@@ -490,7 +515,10 @@ else:
     # Compute speedup relative to SimdQuickHeap
     df_speedup = df[df.n == 2**25].copy()
     simd_times = (
-        df_speedup[df_speedup["type"] == "SimdQuickHeap"]
+        df_speedup[
+            (df_speedup["type"] == "SimdQuickHeap")
+            & df_speedup["name"].map(opts_of).isna()
+        ]
         .groupby(["workload", "elem"])["nanos"]
         .median()
     )
@@ -504,7 +532,8 @@ else:
     print(competitors[["elem", "name", "workload", "type", "nanos", "speedup"]])
 
     df["order"] = pd.Categorical(df["type"], categories=type_order, ordered=True)
-    df = df.sort_values(["order", "name"])
+    df["opts"] = df["name"].map(opts_of).fillna("")
+    df = df.sort_values(["order", "opts", "name"])
     ops = df["ops"] * np.log2(df["n"])
     for m in metric_cols:
         df[m] = df[m] / ops
@@ -528,7 +557,7 @@ else:
             return ":"
         # Match the graph-plot hatching: Avx512 solid, Avx2 patterned
         if tp == "SimdQuickHeap":
-            return "-" if "Avx512" in name else "--"
+            return "-" if "Avx512" in name or opts_of(name) else "--"
 
         names = all_names_by_type[tp]
         if len(names) >= 2 and names.index(name) == 0:
@@ -543,13 +572,16 @@ else:
         "RandomWiggle",
     ]
     # workloads = ["MonotoneConstantSize"]
+    if workloads_arg:
+        workloads = workloads_arg
 
     plt.close("all")
     p_width = 2
     fig, axs = plt.subplots(
         len(workloads),
         len(elems),
-        figsize=((21 / 2.54, 29.7 / 2.54)),  # Size for A4 PDF
+        # A4 page for all four workloads; a shorter figure for fewer.
+        figsize=(21 / 2.54, 29.7 / 2.54 * max(len(workloads), 1.5) / 4),
         sharex=True,
         sharey=True,
         squeeze=False,
@@ -561,7 +593,7 @@ else:
                 wdf = edf[edf["workload"] == workload]
                 for tp, tgroup in wdf.groupby("type", sort=False):
                     for name, ngroup in tgroup.groupby("name", sort=False):
-                        c = type_colour.get(tp, "gray")
+                        c = opts_colour.get(opts_of(name), type_colour.get(tp, "gray"))
                         if benchname == "ablation":
                             if "Avx2" in name:
                                 c = "red"
@@ -604,6 +636,8 @@ else:
                 axs[i][j].get_legend().remove()
                 axs[i][j].set_ylabel(workload, fontsize=8)
 
+    # Margins and legend offset in inches, so short figures keep the A4 layout.
+    fig_h = fig.get_size_inches()[1]
     # handles, labels_leg = axs[len(workloads) - 1][0].get_legend_handles_labels()
     handles, labels_leg = axs[0][0].get_legend_handles_labels()
     fig.legend(
@@ -612,12 +646,12 @@ else:
         loc="center",
         ncol=4,
         fontsize=8,
-        bbox_to_anchor=(0.5, -0.020),
+        bbox_to_anchor=(0.5, -0.23 / fig_h),
     )
 
     fig.supylabel(label)
-    fig.supxlabel("$n$", y=0.02)
-    fig.subplots_adjust(left=0.12, bottom=0.055, wspace=0.12, hspace=0.08)
+    fig.supxlabel("$n$", y=0.23 / fig_h)
+    fig.subplots_adjust(left=0.12, bottom=0.64 / fig_h, wspace=0.12, hspace=0.08)
 
     fig.savefig(f"plots/{benchname}.svg", bbox_inches="tight")
     fig.savefig(f"plots/{benchname}.pdf", bbox_inches="tight")
