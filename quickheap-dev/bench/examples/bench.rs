@@ -365,6 +365,11 @@ where
     // QUICKHEAP
     #[cfg(feature = "avx2")]
     bench::<T, SimdQuickHeap<T, Avx2>>();
+    // OPTS 201 = A1+A4+A6+A7, the flags both languages share; 217 adds A5.
+    #[cfg(feature = "avx2")]
+    bench::<T, SimdVariant<T, 201>>();
+    #[cfg(feature = "avx2")]
+    bench::<T, SimdVariant<T, 217>>();
     #[cfg(feature = "avx512")]
     bench::<T, SimdQuickHeap<T, Avx512>>();
 
