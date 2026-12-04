@@ -202,17 +202,14 @@ impl<T: ElemT + Default, S: simd::SimdElem<T>, P: VecPivotStrategy<T>, const OPT
         let layer = &mut self.buckets[target_layer];
 
         if target_layer == self.pivots.len() && layer.len() < Self::N {
-            // Count the number of larger elements in the prefix and insert the new element after them.
-
-            let pos: usize;
-            if SIMD_INSERT {
-                pos = simd::insert_pos::<T, S>(layer, t);
-                debug_assert!(pos == layer.partition_point(|x| *x > t));
+            // The terminal layer decreases, so a key no larger than the last one is the new
+            // minimum. Any other key goes after the keys larger than it.
+            if layer.last().is_none_or(|&last| t <= last) {
+                layer.push(t);
             } else {
-                pos = layer.partition_point(|x| *x > t);
+                let pos = layer.partition_point(|x| *x > t);
+                layer.insert(pos, t);
             }
-
-            layer.insert(pos, t);
         } else {
             layer.push(t);
         }
