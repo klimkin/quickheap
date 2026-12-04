@@ -50,6 +50,7 @@ use std::marker::PhantomData;
 #[cfg(feature = "c")]
 #[doc(hidden)]
 pub mod c;
+mod network;
 #[doc(hidden)]
 pub mod decrease_key;
 #[doc(hidden)]
@@ -322,7 +323,7 @@ impl<T: ElemT + Default, S: simd::SimdElem<T>, P: VecPivotStrategy<T>, const OPT
     #[inline(always)]
     fn sort_terminal(layer: &mut [T]) {
         if OPTS & OPT_SORT_NETWORK != 0 && layer.len() <= 16 {
-            sort_terminal_descending::<T, S>(layer);
+            network::sort_terminal_descending(layer, S::MAX);
         } else {
             layer.sort_unstable_by_key(|&x| std::cmp::Reverse(x));
         }
@@ -438,45 +439,6 @@ impl<T: ElemT + Default, S: simd::SimdElem<T>, P: VecPivotStrategy<T>, const OPT
         }
         true
     }
-}
-
-#[inline(never)]
-fn sort_terminal_descending<T: Copy + Ord, S: simd::SimdElem<T>>(layer: &mut [T]) {
-    const W: usize = 16;
-    let n = layer.len();
-    debug_assert!(n <= W);
-    if n <= 8 {
-        for i in 1..n {
-            let t = layer[i];
-            let mut pos = i;
-            while pos != 0 && layer[pos - 1] < t {
-                layer[pos] = layer[pos - 1];
-                pos -= 1;
-            }
-            layer[pos] = t;
-        }
-        return;
-    }
-    let mut v = [S::MAX; W];
-    v[W - n..].copy_from_slice(layer);
-    let mut width = 2;
-    while width <= W {
-        let mut distance = width / 2;
-        while distance != 0 {
-            for i in 0..W {
-                let j = i ^ distance;
-                if j > i {
-                    let (hi, lo) = (v[i].max(v[j]), v[i].min(v[j]));
-                    let up = i & width == 0;
-                    v[i] = if up { hi } else { lo };
-                    v[j] = if up { lo } else { hi };
-                }
-            }
-            distance /= 2;
-        }
-        width *= 2;
-    }
-    layer.copy_from_slice(&v[W - n..]);
 }
 
 /// The key-value pair SimdQuickHeap implementation
