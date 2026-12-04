@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Usage: plot.sh OUTPUT.csv
-# Builds the bench with the default features (avx2, ffi), copies the binary so
+# Builds the bench with avx2 and ffi (the competitors), copies the binary so
 # a rebuild cannot change it mid-run, and runs the README plot sweep pinned to
 # CPU ${BENCH_CPU:-3}. Writes OUTPUT.csv, the bench's stderr table to OUTPUT.log,
 # start/end load to OUTPUT.load, and every 30 s the load and current heap to
@@ -16,7 +16,7 @@ out=$(cd "$(dirname "$out")" && pwd)/$(basename "$out")
 # Cargo reads the toolchain and target-cpu=native from the working directory.
 cd "$(dirname "$0")/.."
 
-src=$(cargo build --release --example bench --message-format=json-render-diagnostics |
+src=$(cargo build --release --example bench --features ffi --message-format=json-render-diagnostics |
     sed -n 's/.*"executable":"\([^"]*\)".*/\1/p')
 bin=$(mktemp "${TMPDIR:-/tmp}/plot-bench.XXXXXX")
 logger=
