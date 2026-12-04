@@ -111,12 +111,24 @@ mod avx2 {
 
     #[inline(always)]
     unsafe fn min<const SIGNED: bool>(a: __m256i, b: __m256i) -> __m256i {
-        if SIGNED { _mm256_min_epi32(a, b) } else { _mm256_min_epu32(a, b) }
+        unsafe {
+            if SIGNED {
+                _mm256_min_epi32(a, b)
+            } else {
+                _mm256_min_epu32(a, b)
+            }
+        }
     }
 
     #[inline(always)]
     unsafe fn max<const SIGNED: bool>(a: __m256i, b: __m256i) -> __m256i {
-        if SIGNED { _mm256_max_epi32(a, b) } else { _mm256_max_epu32(a, b) }
+        unsafe {
+            if SIGNED {
+                _mm256_max_epi32(a, b)
+            } else {
+                _mm256_max_epu32(a, b)
+            }
+        }
     }
 
     #[inline(always)]
@@ -124,45 +136,55 @@ mod avx2 {
         a: &mut __m256i,
         b: &mut __m256i,
     ) {
-        let (pa, pb) = match D {
-            8 => (*b, *a),
-            1 => (_mm256_shuffle_epi32::<0xB1>(*a), _mm256_shuffle_epi32::<0xB1>(*b)),
-            2 => (_mm256_shuffle_epi32::<0x4E>(*a), _mm256_shuffle_epi32::<0x4E>(*b)),
-            _ => (
-                _mm256_permute2x128_si256::<0x01>(*a, *a),
-                _mm256_permute2x128_si256::<0x01>(*b, *b),
-            ),
-        };
-        let ka = const { keep_max(0, W, D) };
-        let kb = const { keep_max(1, W, D) };
-        let ka = _mm256_loadu_si256(ka.as_ptr().cast());
-        let kb = _mm256_loadu_si256(kb.as_ptr().cast());
-        *a = _mm256_blendv_epi8(min::<SIGNED>(*a, pa), max::<SIGNED>(*a, pa), ka);
-        *b = _mm256_blendv_epi8(min::<SIGNED>(*b, pb), max::<SIGNED>(*b, pb), kb);
+        unsafe {
+            let (pa, pb) = match D {
+                8 => (*b, *a),
+                1 => (
+                    _mm256_shuffle_epi32::<0xB1>(*a),
+                    _mm256_shuffle_epi32::<0xB1>(*b),
+                ),
+                2 => (
+                    _mm256_shuffle_epi32::<0x4E>(*a),
+                    _mm256_shuffle_epi32::<0x4E>(*b),
+                ),
+                _ => (
+                    _mm256_permute2x128_si256::<0x01>(*a, *a),
+                    _mm256_permute2x128_si256::<0x01>(*b, *b),
+                ),
+            };
+            let ka = const { keep_max(0, W, D) };
+            let kb = const { keep_max(1, W, D) };
+            let ka = _mm256_loadu_si256(ka.as_ptr().cast());
+            let kb = _mm256_loadu_si256(kb.as_ptr().cast());
+            *a = _mm256_blendv_epi8(min::<SIGNED>(*a, pa), max::<SIGNED>(*a, pa), ka);
+            *b = _mm256_blendv_epi8(min::<SIGNED>(*b, pb), max::<SIGNED>(*b, pb), kb);
+        }
     }
 
     /// Sorts `n` (9..=16) 32-bit keys at `p` into decreasing order. Masked loads
     /// and stores touch only p[0..n).
     #[inline(always)]
     pub(super) unsafe fn sort16<const SIGNED: bool>(p: *mut i32, n: usize) {
-        let count = _mm256_set1_epi32(n as i32);
-        let ma = _mm256_cmpgt_epi32(count, _mm256_setr_epi32(0, 1, 2, 3, 4, 5, 6, 7));
-        let mb = _mm256_cmpgt_epi32(count, _mm256_setr_epi32(8, 9, 10, 11, 12, 13, 14, 15));
-        let low = _mm256_set1_epi32(if SIGNED { i32::MIN } else { 0 });
-        let mut a = _mm256_blendv_epi8(low, _mm256_maskload_epi32(p, ma), ma);
-        let mut b = _mm256_blendv_epi8(low, _mm256_maskload_epi32(p.add(8), mb), mb);
-        stage::<2, 1, SIGNED>(&mut a, &mut b);
-        stage::<4, 2, SIGNED>(&mut a, &mut b);
-        stage::<4, 1, SIGNED>(&mut a, &mut b);
-        stage::<8, 4, SIGNED>(&mut a, &mut b);
-        stage::<8, 2, SIGNED>(&mut a, &mut b);
-        stage::<8, 1, SIGNED>(&mut a, &mut b);
-        stage::<16, 8, SIGNED>(&mut a, &mut b);
-        stage::<16, 4, SIGNED>(&mut a, &mut b);
-        stage::<16, 2, SIGNED>(&mut a, &mut b);
-        stage::<16, 1, SIGNED>(&mut a, &mut b);
-        _mm256_maskstore_epi32(p, ma, a);
-        _mm256_maskstore_epi32(p.add(8), mb, b);
+        unsafe {
+            let count = _mm256_set1_epi32(n as i32);
+            let ma = _mm256_cmpgt_epi32(count, _mm256_setr_epi32(0, 1, 2, 3, 4, 5, 6, 7));
+            let mb = _mm256_cmpgt_epi32(count, _mm256_setr_epi32(8, 9, 10, 11, 12, 13, 14, 15));
+            let low = _mm256_set1_epi32(if SIGNED { i32::MIN } else { 0 });
+            let mut a = _mm256_blendv_epi8(low, _mm256_maskload_epi32(p, ma), ma);
+            let mut b = _mm256_blendv_epi8(low, _mm256_maskload_epi32(p.add(8), mb), mb);
+            stage::<2, 1, SIGNED>(&mut a, &mut b);
+            stage::<4, 2, SIGNED>(&mut a, &mut b);
+            stage::<4, 1, SIGNED>(&mut a, &mut b);
+            stage::<8, 4, SIGNED>(&mut a, &mut b);
+            stage::<8, 2, SIGNED>(&mut a, &mut b);
+            stage::<8, 1, SIGNED>(&mut a, &mut b);
+            stage::<16, 8, SIGNED>(&mut a, &mut b);
+            stage::<16, 4, SIGNED>(&mut a, &mut b);
+            stage::<16, 2, SIGNED>(&mut a, &mut b);
+            stage::<16, 1, SIGNED>(&mut a, &mut b);
+            _mm256_maskstore_epi32(p, ma, a);
+            _mm256_maskstore_epi32(p.add(8), mb, b);
+        }
     }
 }
 
@@ -196,11 +218,94 @@ mod tests {
             check(&r.iter().map(|&k| k as i64).collect::<Vec<_>>(), i64::MAX);
             check(&r, u64::MAX);
             // Small ranges give duplicates.
-            check(&r.iter().map(|&k| (k % 5) as i32).collect::<Vec<_>>(), i32::MAX);
+            check(
+                &r.iter().map(|&k| (k % 5) as i32).collect::<Vec<_>>(),
+                i32::MAX,
+            );
         }
-        check(&[i32::MIN, i32::MAX, 0, -1, 1, i32::MIN, i32::MAX, 7, 7, -7, 3, 2, 1, 0, -9, 5], i32::MAX);
-        check(&[0, u32::MAX, 1, u32::MAX - 1, 0, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, u32::MAX], u32::MAX);
-        check(&[i64::MIN, i64::MAX, 0, -1, 1, i64::MIN, 4, 3, 2, 1, 0, -1, -2, -3, -4, 9], i64::MAX);
-        check(&[0, u64::MAX, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, u64::MAX, 0], u64::MAX);
+        check(
+            &[
+                i32::MIN,
+                i32::MAX,
+                0,
+                -1,
+                1,
+                i32::MIN,
+                i32::MAX,
+                7,
+                7,
+                -7,
+                3,
+                2,
+                1,
+                0,
+                -9,
+                5,
+            ],
+            i32::MAX,
+        );
+        check(
+            &[
+                0,
+                u32::MAX,
+                1,
+                u32::MAX - 1,
+                0,
+                9,
+                8,
+                7,
+                6,
+                5,
+                4,
+                3,
+                2,
+                1,
+                0,
+                u32::MAX,
+            ],
+            u32::MAX,
+        );
+        check(
+            &[
+                i64::MIN,
+                i64::MAX,
+                0,
+                -1,
+                1,
+                i64::MIN,
+                4,
+                3,
+                2,
+                1,
+                0,
+                -1,
+                -2,
+                -3,
+                -4,
+                9,
+            ],
+            i64::MAX,
+        );
+        check(
+            &[
+                0,
+                u64::MAX,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                u64::MAX,
+                0,
+            ],
+            u64::MAX,
+        );
     }
 }

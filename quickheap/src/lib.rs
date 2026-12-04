@@ -50,9 +50,9 @@ use std::marker::PhantomData;
 #[cfg(feature = "c")]
 #[doc(hidden)]
 pub mod c;
-mod network;
 #[doc(hidden)]
 pub mod decrease_key;
+mod network;
 #[doc(hidden)]
 pub mod partitioning;
 #[doc(hidden)]
