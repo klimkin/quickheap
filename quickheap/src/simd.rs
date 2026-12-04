@@ -375,12 +375,24 @@ unsafe fn insert_shifted_avx2_64(layer: *mut i64, len: usize, e: i64, flip: i64)
     }
 }
 
+/// An empty pivot vector whose first 128 slots are initialized, so [`push_position`]'s
+/// whole-register loads past its length read initialized memory. Popping pivots and growing
+/// the vector keep those bytes initialized.
+pub fn pivot_buffer<T: crate::ElemT>() -> Vec<T> {
+    let mut pivots = vec![T::zero(); 128];
+    pivots.clear();
+    pivots
+}
+
 /// Classify the element t against the decreasing list of pivots.
 ///
-/// # Safety
-/// `pivots` is initialized with a capacity of 128, so reading out-of-bounds is fine.
+/// The SIMD path loads whole registers, up to `S::L - 1` slots past `pivots.len() <= 64`.
+/// `pivots` must come from [`pivot_buffer`], whose first 128 slots are initialized; taking the
+/// `Vec` rather than a slice keeps those reads within the pointer's provenance.
 #[inline(always)]
-pub fn push_position<T: Copy + Ord, S: SimdElem<T>>(pivots: &[T], t: T) -> usize {
+#[allow(clippy::ptr_arg)]
+pub fn push_position<T: Copy + Ord, S: SimdElem<T>>(pivots: &Vec<T>, t: T) -> usize {
+    debug_assert!(pivots.capacity() >= 64 + S::L);
     if pivots.len() <= 64 {
         let t_simd = S::splat(t);
 
@@ -425,9 +437,11 @@ pub fn insert_pos<T: Copy + Ord, S: SimdElem<T>>(elems: &[T], e: T) -> usize {
 /// Pivots decrease, so every later chunk would start with such a pivot and add 0.
 ///
 /// # Safety
-/// Reads up to `S::L - 1` elements past `pivots.len()`, which the caller must own.
+/// Reads up to `S::L - 1` elements past `pivots.len()`, which must be initialized, as in a
+/// [`pivot_buffer`].
 #[inline(always)]
-pub unsafe fn push_position_early_exit<T: Copy + Ord, S: SimdElem<T>>(pivots: &[T], t: T) -> usize {
+#[allow(clippy::ptr_arg)]
+pub unsafe fn push_position_early_exit<T: Copy + Ord, S: SimdElem<T>>(pivots: &Vec<T>, t: T) -> usize {
     if pivots.len() <= 64 {
         let t_simd = S::splat(t);
 

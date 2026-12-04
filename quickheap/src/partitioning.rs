@@ -50,7 +50,9 @@ impl<T: ElemT, S: simd::SimdElem<T>> VecPartitioning<T, S> {
         cur_layer.reserve(S::L);
         next_layer.reserve(n + S::L);
 
-        unsafe { cur_layer.set_len(n + S::L) };
+        // The tail load below reads a whole register past `n`; write those slots so it reads
+        // initialized memory.
+        cur_layer.resize(n + S::L, T::zero());
         unsafe { next_layer.set_len(n + S::L) };
 
         let n2 = n.next_multiple_of(S::L).saturating_sub(S::L);

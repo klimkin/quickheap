@@ -158,7 +158,7 @@ impl<T: ElemT + Default, S: simd::SimdElem<T>, P: VecPivotStrategy<T>, const OPT
 {
     fn default() -> Self {
         Self {
-            pivots: Vec::with_capacity(128),
+            pivots: simd::pivot_buffer(),
             buckets: (0..128).map(|_| vec![]).collect(),
             size: 0,
             pops: 0,
@@ -560,7 +560,7 @@ impl<T: ElemT + Debug, S: simd::SimdElem<T>> KvCore<T, S> {
 
     pub fn new() -> Self {
         Self {
-            pivots: Vec::with_capacity(128),
+            pivots: simd::pivot_buffer(),
             pivot_vals: Vec::with_capacity(128),
             keys: (0..128).map(|_| vec![]).collect(),
             values: (0..128).map(|_| vec![]).collect(),
