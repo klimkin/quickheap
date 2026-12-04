@@ -171,17 +171,11 @@ impl<T: ElemT + Default, S: simd::SimdElem<T>, P: VecPivotStrategy<T>> SimdQuick
                 // The layer decreases, so `t` is its new minimum. Appending avoids reloading
                 // the slot the previous push wrote, which stalls on store forwarding.
                 layer.push(t);
+            } else if SIMD_INSERT {
+                simd::insert_descending::<T, S>(layer, t);
             } else {
                 // Count the number of larger elements in the prefix and insert the new element after them.
-
-                let pos: usize;
-                if SIMD_INSERT {
-                    pos = simd::insert_pos::<T, S>(layer, t);
-                    debug_assert!(pos == layer.partition_point(|x| *x > t));
-                } else {
-                    pos = layer.partition_point(|x| *x > t);
-                }
-
+                let pos = layer.partition_point(|x| *x > t);
                 layer.insert(pos, t);
             }
         } else {

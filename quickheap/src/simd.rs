@@ -233,6 +233,144 @@ pub unsafe trait SimdElem<T>: 'static {
         writes: &mut [*mut T],
         cnts: &mut [usize],
     );
+
+    /// Inserts `e` into `layer[..len]`, sorted in decreasing order, leaving `len + 1` keys.
+    /// Equal keys keep no particular order. Slots past `len` may be overwritten.
+    ///
+    /// # Safety
+    /// `layer[..len / Self::L * Self::L + Self::L]` must be allocated, and `layer[..len]`
+    /// initialized and sorted in decreasing order.
+    #[inline(always)]
+    unsafe fn insert_shifted(layer: *mut T, len: usize, e: T)
+    where
+        T: Copy + Ord,
+    {
+        unsafe { insert_shifted_scalar(layer, len, e) }
+    }
+}
+
+/// The portable `SimdElem::insert_shifted`: a binary search, then a shift of the smaller keys.
+///
+/// # Safety
+/// `layer[..len + 1]` must be allocated and `layer[..len]` initialized and sorted in
+/// decreasing order.
+#[inline(always)]
+unsafe fn insert_shifted_scalar<T: Copy + Ord>(layer: *mut T, len: usize, e: T) {
+    unsafe {
+        let pos = std::slice::from_raw_parts(layer, len).partition_point(|&x| x > e);
+        std::ptr::copy(layer.add(pos), layer.add(pos + 1), len - pos);
+        layer.add(pos).write(e);
+    }
+}
+
+/// Inserts `e` into `layer`, sorted in decreasing order, by `S::insert_shifted`.
+#[inline(always)]
+pub fn insert_descending<T: crate::ElemT, S: SimdElem<T>>(layer: &mut Vec<T>, e: T) {
+    let len = layer.len();
+    // `insert_shifted` may store whole registers up to the end of the one holding index `len`.
+    layer.reserve((len / S::L + 1) * S::L - len);
+    // SAFETY: the reserve above allocates `layer[..len / S::L * S::L + S::L]`, and `layer`
+    // holds `len` initialized keys in decreasing order.
+    unsafe {
+        S::insert_shifted(layer.as_mut_ptr(), len, e);
+        layer.set_len(len + 1);
+    }
+}
+
+/// The AVX2 `SimdElem::insert_shifted` for 32-bit keys, compared as signed after `^ flip`.
+///
+/// Rewrites whole registers `0..=len / 8` at their load addresses. The next push loads the
+/// same registers, so each load forwards from one store of equal address and width instead
+/// of waiting for the store to commit, as it must after scalar shift stores. The register
+/// holding index `len` is a masked load, which reads only `layer[..len]`.
+///
+/// # Safety
+/// `layer[..len / 8 * 8 + 8]` must be allocated, and `layer[..len]` initialized and sorted
+/// in decreasing order.
+#[cfg(target_feature = "avx2")]
+#[inline(always)]
+unsafe fn insert_shifted_avx2_32(layer: *mut i32, len: usize, e: i32, flip: i32) {
+    use core::arch::x86_64::*;
+    unsafe {
+        let e_simd = _mm256_set1_epi32(e);
+        let flip = _mm256_set1_epi32(flip);
+        let e_order = _mm256_xor_si256(e_simd, flip);
+        let lanes = _mm256_setr_epi32(0, 1, 2, 3, 4, 5, 6, 7);
+        let mut prev = e_simd;
+        let mut i = 0;
+        while i <= len {
+            let ptr = layer.add(i) as *mut __m256i;
+            let in_range = _mm256_cmpgt_epi32(_mm256_set1_epi32((len - i).min(8) as i32), lanes);
+            let mut cur = if i + 8 <= len {
+                _mm256_loadu_si256(ptr)
+            } else {
+                _mm256_maskload_epi32(ptr as *const i32, in_range)
+            };
+            // Hides that `cur` is memory, or LLVM turns the final blend into a masked
+            // store, which cannot forward to later loads.
+            #[cfg(not(miri))]
+            core::arch::asm!("/* {0} */", inout(ymm_reg) cur, options(pure, nomem, nostack, preserves_flags));
+            // Lane j takes key j - 1, the last lane of `prev` entering lane 0.
+            let shifted =
+                _mm256_alignr_epi8::<12>(cur, _mm256_permute2x128_si256::<0x21>(prev, cur));
+            let keep = _mm256_and_si256(
+                _mm256_cmpgt_epi32(_mm256_xor_si256(cur, flip), e_order),
+                in_range,
+            );
+            let moved = _mm256_blendv_epi8(
+                shifted,
+                e_simd,
+                _mm256_cmpgt_epi32(_mm256_xor_si256(shifted, flip), e_order),
+            );
+            _mm256_storeu_si256(ptr, _mm256_blendv_epi8(moved, cur, keep));
+            prev = cur;
+            i += 8;
+        }
+    }
+}
+
+/// The 64-bit `insert_shifted_avx2_32`: rewrites registers `0..=len / 4`.
+///
+/// # Safety
+/// `layer[..len / 4 * 4 + 4]` must be allocated, and `layer[..len]` initialized and sorted
+/// in decreasing order.
+#[cfg(target_feature = "avx2")]
+#[inline(always)]
+unsafe fn insert_shifted_avx2_64(layer: *mut i64, len: usize, e: i64, flip: i64) {
+    use core::arch::x86_64::*;
+    unsafe {
+        let e_simd = _mm256_set1_epi64x(e);
+        let flip = _mm256_set1_epi64x(flip);
+        let e_order = _mm256_xor_si256(e_simd, flip);
+        let lanes = _mm256_setr_epi64x(0, 1, 2, 3);
+        let mut prev = e_simd;
+        let mut i = 0;
+        while i <= len {
+            let ptr = layer.add(i) as *mut __m256i;
+            let in_range = _mm256_cmpgt_epi64(_mm256_set1_epi64x((len - i).min(4) as i64), lanes);
+            let mut cur = if i + 4 <= len {
+                _mm256_loadu_si256(ptr)
+            } else {
+                _mm256_maskload_epi64(ptr as *const i64, in_range)
+            };
+            #[cfg(not(miri))]
+            core::arch::asm!("/* {0} */", inout(ymm_reg) cur, options(pure, nomem, nostack, preserves_flags));
+            let shifted =
+                _mm256_alignr_epi8::<8>(cur, _mm256_permute2x128_si256::<0x21>(prev, cur));
+            let keep = _mm256_and_si256(
+                _mm256_cmpgt_epi64(_mm256_xor_si256(cur, flip), e_order),
+                in_range,
+            );
+            let moved = _mm256_blendv_epi8(
+                shifted,
+                e_simd,
+                _mm256_cmpgt_epi64(_mm256_xor_si256(shifted, flip), e_order),
+            );
+            _mm256_storeu_si256(ptr, _mm256_blendv_epi8(moved, cur, keep));
+            prev = cur;
+            i += 4;
+        }
+    }
 }
 
 /// Classify the element t against the decreasing list of pivots.
@@ -632,6 +770,13 @@ macro_rules! impl_simd_elem_32 {
 
             avx2_partition_multi!($t, UNIQSHUF32, 0xFFu8, u8);
             avx2_partition_3way!($t, UNIQSHUF32, 0xFFu8, u8);
+
+            #[inline(always)]
+            unsafe fn insert_shifted(layer: *mut $t, len: usize, e: $t) {
+                // Unsigned keys compare as signed after flipping the sign bit.
+                let flip = if <$t>::MIN == 0 { i32::MIN } else { 0 };
+                unsafe { insert_shifted_avx2_32(layer as *mut i32, len, e as i32, flip) }
+            }
         }
     };
 }
@@ -928,6 +1073,13 @@ macro_rules! impl_simd_elem_64 {
 
             avx2_partition_multi!($t, UNIQSHUF64, 0xFu8, u8);
             avx2_partition_3way!($t, UNIQSHUF64, 0xFu8, u8);
+
+            #[inline(always)]
+            unsafe fn insert_shifted(layer: *mut $t, len: usize, e: $t) {
+                // Unsigned keys compare as signed after flipping the sign bit.
+                let flip = if <$t>::MIN == 0 { i64::MIN } else { 0 };
+                unsafe { insert_shifted_avx2_64(layer as *mut i64, len, e as i64, flip) }
+            }
         }
     };
 }
@@ -1302,6 +1454,14 @@ macro_rules! impl_simd_elem_32_avx512 {
                 _mm512_mask_compressstoreu_epi32,
                 i32
             );
+
+            /// Reuses the AVX2 kernel: every AVX-512 CPU has AVX2, and `insert_descending`
+            /// reserves whole 512-bit registers, which cover its 256-bit stores.
+            #[inline(always)]
+            unsafe fn insert_shifted(layer: *mut $t, len: usize, e: $t) {
+                let flip = if <$t>::MIN == 0 { i32::MIN } else { 0 };
+                unsafe { insert_shifted_avx2_32(layer as *mut i32, len, e as i32, flip) }
+            }
         }
     };
 }
@@ -1694,6 +1854,14 @@ macro_rules! impl_simd_elem_64_avx512 {
                 _mm512_mask_compressstoreu_epi64,
                 i64
             );
+
+            /// Reuses the AVX2 kernel: every AVX-512 CPU has AVX2, and `insert_descending`
+            /// reserves whole 512-bit registers, which cover its 256-bit stores.
+            #[inline(always)]
+            unsafe fn insert_shifted(layer: *mut $t, len: usize, e: $t) {
+                let flip = if <$t>::MIN == 0 { i64::MIN } else { 0 };
+                unsafe { insert_shifted_avx2_64(layer as *mut i64, len, e as i64, flip) }
+            }
         }
     };
 }
@@ -3273,3 +3441,65 @@ transmute([
 0, 0, 0, 0, 0, 0, 0, 0, //1111
 ])
 };
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// Inserts every probe key into every decreasing prefix of `keys`, up to 32 keys, with
+    /// `insert`, in a buffer of exactly the `len / L * L + L` slots it may touch, and
+    /// compares the first `len + 1` slots with a sort.
+    fn check<T: crate::ElemT + Debug>(keys: &[T], l: usize, insert: unsafe fn(*mut T, usize, T)) {
+        for len in 0..=keys.len().min(32) {
+            let mut layer = keys[..len].to_vec();
+            layer.sort_unstable_by(|a, b| b.cmp(a));
+            let mut probes = layer.clone();
+            probes.extend(layer.iter().map(|&x| x.saturating_add(T::one())));
+            probes.extend(layer.iter().map(|&x| x.saturating_sub(T::one())));
+            probes.extend([T::min_value(), T::max_value(), T::zero()]);
+            for e in probes {
+                let mut buf = Vec::with_capacity(len / l * l + l);
+                buf.extend_from_slice(&layer);
+                unsafe {
+                    insert(buf.as_mut_ptr(), len, e);
+                    buf.set_len(len + 1);
+                }
+                let mut want = layer.clone();
+                want.push(e);
+                want.sort_unstable_by(|a, b| b.cmp(a));
+                assert_eq!(buf, want, "len = {len}, e = {e:?}");
+            }
+        }
+    }
+
+    fn check_all<T: crate::ElemT + Debug, S: SimdElem<T>>(keys: &[T]) {
+        check::<T>(keys, S::L, S::insert_shifted);
+        check::<T>(keys, S::L, insert_shifted_scalar::<T>);
+    }
+
+    #[cfg(target_feature = "avx2")]
+    #[test]
+    fn insert_shifted_every_length_and_extreme_keys() {
+        let mut x = 0x9E37_79B9_7F4A_7C15u64;
+        let mut next = || {
+            x ^= x << 13;
+            x ^= x >> 7;
+            x ^= x << 17;
+            x
+        };
+        // Miri interprets every intrinsic, so it checks fewer layers.
+        for round in 0..if cfg!(miri) { 2 } else { 20 } {
+            let mut r: Vec<u64> = (0..32).map(|_| next()).collect();
+            if round % 2 == 1 {
+                // Small ranges give duplicates.
+                r.iter_mut().for_each(|k| *k %= 5);
+            }
+            r[round % 32] = 0;
+            r[(round * 7 + 3) % 32] = u64::MAX;
+            check_all::<i32, Avx2>(&r.iter().map(|&k| k as i32).collect::<Vec<_>>());
+            check_all::<u32, Avx2>(&r.iter().map(|&k| k as u32).collect::<Vec<_>>());
+            check_all::<i64, Avx2>(&r.iter().map(|&k| k as i64).collect::<Vec<_>>());
+            check_all::<u64, Avx2>(&r);
+        }
+    }
+}
