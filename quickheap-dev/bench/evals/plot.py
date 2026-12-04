@@ -26,8 +26,12 @@ df = df[~df["heap"].str.startswith("quickheap_dev::")]
 # SimdQuickHeap<T, S, OPTS> rows: variant flags per OPTS value (see
 # quickheap/src/lib.rs) and the line colour that sets them apart from the
 # black baseline.
-opts_flags = {"201": "A1+A4+A6+A7", "217": "A1+A4+A5+A6+A7"}
-opts_colour = {"201": "#00979d", "217": "#b5179e"}
+FLAG_BITS = {"A1": 1, "A2": 2, "A3": 4, "A4": 8, "A5": 16, "A6": 64, "A7": 128, "A8": 256, "A9": 512}
+OPTS_COLOURS = ("#00979d", "#b5179e", "#e08a00", "#5a5ac8")
+
+
+def opts_flags(opts):
+    return "+".join(f for f, bit in FLAG_BITS.items() if int(opts) & bit)
 
 
 def opts_of(name):
@@ -80,6 +84,8 @@ df["workload"] = (
 df["name"] = df["name"].str.replace(r"<true>", "", regex=True)
 
 df["type"] = df["name"].str.split("<").str[0]
+# Variant lines get colours in ascending OPTS order, as in the C++ README plot.
+opts_colour = dict(zip(sorted({opts_of(n) for n in df["name"].unique()} - {None}, key=int), OPTS_COLOURS))
 
 # Sort by type
 type_order = [
@@ -150,7 +156,7 @@ type_colour["SimdQuickHeap"] = "black"
 def rewrite_legend(s):
     opts = opts_of(s)
     if opts:
-        return f"SimdQuickHeap {opts_flags.get(opts, 'OPTS ' + opts)}"
+        return f"SimdQuickHeap {opts_flags(opts)}"
     s = re.sub("<T>", "", s)
     s = re.sub("DaryHeapOrx<T, 8>", "Orx-8-aryHeap", s)
     s = re.sub("LinearScan", "L", s)
