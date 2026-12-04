@@ -206,6 +206,8 @@ impl<T: ElemT + Default, S: simd::SimdElem<T>, P: VecPivotStrategy<T>, const OPT
             // minimum. Any other key goes after the keys larger than it.
             if layer.last().is_none_or(|&last| t <= last) {
                 layer.push(t);
+            } else if SIMD_INSERT {
+                simd::insert_descending::<T, S>(layer, t);
             } else {
                 let pos = layer.partition_point(|x| *x > t);
                 layer.insert(pos, t);
