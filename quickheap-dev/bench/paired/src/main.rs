@@ -63,11 +63,11 @@ impl<T: Key> Queue<T> for Binary<T> {
 }
 
 #[cfg(feature = "quickheap-avx2")]
-struct Quick<T: Key>(quickheap::SimdQuickHeap<T, quickheap::Avx2>)
+struct Quick<T: Key + quickheap::ElemT>(quickheap::SimdQuickHeap<T, quickheap::Avx2>)
 where
     quickheap::Avx2: quickheap::SimdElem<T>;
 #[cfg(feature = "quickheap-avx2")]
-impl<T: Key> Default for Quick<T>
+impl<T: Key + quickheap::ElemT> Default for Quick<T>
 where
     quickheap::Avx2: quickheap::SimdElem<T>,
 {
@@ -76,7 +76,7 @@ where
     }
 }
 #[cfg(feature = "quickheap-avx2")]
-impl<T: Key> Queue<T> for Quick<T>
+impl<T: Key + quickheap::ElemT> Queue<T> for Quick<T>
 where
     quickheap::Avx2: quickheap::SimdElem<T>,
 {
