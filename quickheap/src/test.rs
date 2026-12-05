@@ -468,6 +468,11 @@ macro_rules! variant_tests {
             #[test] fn i32() { ops_match_reference::<i32, SimdQuickHeap<i32, Avx2, MedianOfM<3>, $opts>>(); }
             #[test] fn u64() { ops_match_reference::<u64, SimdQuickHeap<u64, Avx2, MedianOfM<3>, $opts>>(); }
             #[test] fn i64() { ops_match_reference::<i64, SimdQuickHeap<i64, Avx2, MedianOfM<3>, $opts>>(); }
+            // MIN, MAX, negative and full-width keys.
+            mod u32_gen { use super::*; heap_tests!(u32, SimdQuickHeap<u32, Avx2, MedianOfM<3>, $opts>, 8); }
+            mod i32_gen { use super::*; heap_tests!(i32, SimdQuickHeap<i32, Avx2, MedianOfM<3>, $opts>, 8); }
+            mod u64_gen { use super::*; heap_tests!(u64, SimdQuickHeap<u64, Avx2, MedianOfM<3>, $opts>, 4); }
+            mod i64_gen { use super::*; heap_tests!(i64, SimdQuickHeap<i64, Avx2, MedianOfM<3>, $opts>, 4); }
         }
     )*};
 }
@@ -490,6 +495,8 @@ mod variants {
         quickheap_a1234 = 15,
         quickheap_a12345 = 31,
         quickheap_a123456789 = 991,
-        quickheap_aa = 32,
+        quickheap_o201 = 201,
+        quickheap_o217 = 217,
+        quickheap_o219 = 219,
     }
 }
