@@ -27,7 +27,7 @@ df = df[~df["heap"].str.startswith("quickheap_dev::")]
 # quickheap/src/lib.rs) and the line colour that sets them apart from the
 # black baseline.
 FLAG_BITS = {"A1": 1, "A2": 2, "A3": 4, "A4": 8, "A5": 16, "A6": 64, "A7": 128, "A8": 256, "A9": 512}
-OPTS_COLOURS = ("#00979d", "#b5179e", "#e08a00", "#5a5ac8")
+OPTS_COLOURS = ("#00979d", "#b5179e", "#5a5ac8", "#6b8e23")
 
 
 def opts_flags(opts):
