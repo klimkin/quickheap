@@ -378,20 +378,21 @@ unsafe fn insert_shifted_avx2_64(layer: *mut i64, len: usize, e: i64, flip: i64)
 /// An empty pivot vector whose first 128 slots are initialized, so [`push_position`]'s
 /// whole-register loads past its length read initialized memory. Popping pivots and growing
 /// the vector keep those bytes initialized.
-pub fn pivot_buffer<T: crate::ElemT>() -> Vec<T> {
-    let mut pivots = vec![T::zero(); 128];
+pub fn pivot_buffer<T: Copy, S: SimdElem<T>>() -> Vec<T> {
+    let mut pivots = vec![S::MAX; 128];
     pivots.clear();
     pivots
 }
 
 /// Classify the element t against the decreasing list of pivots.
 ///
-/// The SIMD path loads whole registers, up to `S::L - 1` slots past `pivots.len() <= 64`.
-/// `pivots` must come from [`pivot_buffer`], whose first 128 slots are initialized; taking the
-/// `Vec` rather than a slice keeps those reads within the pointer's provenance.
+/// # Safety
+/// While `pivots.len() <= 64`, the SIMD path loads whole registers, up to `S::L - 1` slots past
+/// `len`. Those slots must be initialized: build `pivots` with [`pivot_buffer`]. Taking the `Vec`
+/// rather than a slice keeps those reads within the pointer's provenance.
 #[inline(always)]
 #[allow(clippy::ptr_arg)]
-pub fn push_position<T: Copy + Ord, S: SimdElem<T>>(pivots: &Vec<T>, t: T) -> usize {
+pub unsafe fn push_position<T: Copy + Ord, S: SimdElem<T>>(pivots: &Vec<T>, t: T) -> usize {
     debug_assert!(pivots.capacity() >= 64 + S::L);
     if pivots.len() <= 64 {
         let t_simd = S::splat(t);
@@ -420,8 +421,8 @@ pub fn insert_pos<T: Copy + Ord, S: SimdElem<T>>(elems: &[T], e: T) -> usize {
 
     let mut target_pos = 0;
     let mut i = 0;
-    while i < elems.len() {
-        // The caller must provide initialized padding for this full SIMD load.
+    // Full SIMD loads only where a whole register lies inside `elems`.
+    while i + S::L <= elems.len() {
         unsafe {
             let vals = (elems.as_ptr().add(i) as *const S::Simd).read_unaligned();
             target_pos += S::simd_lt_bitmask(e_simd, vals).trailing_ones() as usize;
@@ -430,7 +431,7 @@ pub fn insert_pos<T: Copy + Ord, S: SimdElem<T>>(elems: &[T], e: T) -> usize {
         i += S::L;
     }
 
-    target_pos.min(elems.len())
+    target_pos + elems[i..].iter().take_while(|&&x| x > e).count()
 }
 
 /// `push_position` that stops the SIMD scan at the first chunk holding a pivot `<= t`.
