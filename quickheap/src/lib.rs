@@ -322,7 +322,7 @@ impl<T: ElemT + Default, S: simd::SimdElem<T>, P: VecPivotStrategy<T>, const OPT
     #[inline(always)]
     fn sort_terminal(layer: &mut [T]) {
         if OPTS & OPT_SORT_NETWORK != 0 && layer.len() <= 16 {
-            network::sort_terminal_descending(layer, S::MAX);
+            network::sort_terminal_descending(layer);
         } else {
             layer.sort_unstable_by_key(|&x| std::cmp::Reverse(x));
         }

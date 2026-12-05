@@ -5,12 +5,11 @@
 //! otherwise. Unused slots hold the type's minimum, which sorts last, so the
 //! first `n` slots come out as the sorted layer.
 
-use std::mem::{size_of, transmute_copy};
+use crate::ElemT;
 
-/// Sorts `layer` (at most 16 keys) into decreasing order. `max` is the key type's
-/// maximum; its bit pattern tells signed from unsigned keys.
+/// Sorts `layer` (at most 16 keys) into decreasing order.
 #[inline(never)]
-pub(crate) fn sort_terminal_descending<T: Copy + Ord>(layer: &mut [T], max: T) {
+pub(crate) fn sort_terminal_descending<T: ElemT>(layer: &mut [T]) {
     let n = layer.len();
     debug_assert!(n <= 16);
     if n <= 8 {
@@ -27,10 +26,10 @@ pub(crate) fn sort_terminal_descending<T: Copy + Ord>(layer: &mut [T], max: T) {
     }
     #[cfg(all(target_arch = "x86_64", target_feature = "avx2"))]
     if size_of::<T>() == 4 {
-        // SAFETY: T is a 32-bit primitive integer, and n is 9..=16.
+        // SAFETY: T is a 32-bit primitive integer, so i32 has its layout, and n is 9..=16.
         unsafe {
             let p = layer.as_mut_ptr().cast::<i32>();
-            if transmute_copy::<T, u32>(&max) == u32::MAX {
+            if T::min_value() == T::zero() {
                 avx2::sort16::<false>(p, n);
             } else {
                 avx2::sort16::<true>(p, n);
@@ -38,28 +37,10 @@ pub(crate) fn sort_terminal_descending<T: Copy + Ord>(layer: &mut [T], max: T) {
         }
         return;
     }
-    let mut v = [lowest(max); 16];
+    let mut v = [T::min_value(); 16];
     v[..n].copy_from_slice(layer);
     network(&mut v);
     layer.copy_from_slice(&v[..n]);
-}
-
-/// The minimum of a primitive integer type, from the bit pattern of its maximum.
-fn lowest<T: Copy>(max: T) -> T {
-    // SAFETY: T is a primitive integer of the matched size.
-    unsafe {
-        match size_of::<T>() {
-            4 => {
-                let unsigned = transmute_copy::<T, u32>(&max) == u32::MAX;
-                transmute_copy(&if unsigned { 0u32 } else { 1u32 << 31 })
-            }
-            8 => {
-                let unsigned = transmute_copy::<T, u64>(&max) == u64::MAX;
-                transmute_copy(&if unsigned { 0u64 } else { 1u64 << 63 })
-            }
-            _ => unreachable!("network keys are 32- or 64-bit integers"),
-        }
-    }
 }
 
 /// One bitonic stage: slot i pairs with i ^ D, and the pair sorts high-first
@@ -192,10 +173,10 @@ mod avx2 {
 mod tests {
     use super::sort_terminal_descending;
 
-    fn check<T: Copy + Ord + std::fmt::Debug>(keys: &[T], max: T) {
+    fn check<T: crate::ElemT + std::fmt::Debug>(keys: &[T]) {
         for n in 0..=keys.len().min(16) {
             let mut got = keys[..n].to_vec();
-            sort_terminal_descending(&mut got, max);
+            sort_terminal_descending(&mut got);
             let mut want = keys[..n].to_vec();
             want.sort_unstable_by(|a, b| b.cmp(a));
             assert_eq!(got, want, "n = {n}");
@@ -213,99 +194,84 @@ mod tests {
         };
         for _ in 0..200 {
             let r: Vec<u64> = (0..16).map(|_| next()).collect();
-            check(&r.iter().map(|&k| k as i32).collect::<Vec<_>>(), i32::MAX);
-            check(&r.iter().map(|&k| k as u32).collect::<Vec<_>>(), u32::MAX);
-            check(&r.iter().map(|&k| k as i64).collect::<Vec<_>>(), i64::MAX);
-            check(&r, u64::MAX);
+            check(&r.iter().map(|&k| k as i32).collect::<Vec<_>>());
+            check(&r.iter().map(|&k| k as u32).collect::<Vec<_>>());
+            check(&r.iter().map(|&k| k as i64).collect::<Vec<_>>());
+            check(&r);
             // Small ranges give duplicates.
-            check(
-                &r.iter().map(|&k| (k % 5) as i32).collect::<Vec<_>>(),
-                i32::MAX,
-            );
+            check(&r.iter().map(|&k| (k % 5) as i32).collect::<Vec<_>>());
         }
-        check(
-            &[
-                i32::MIN,
-                i32::MAX,
-                0,
-                -1,
-                1,
-                i32::MIN,
-                i32::MAX,
-                7,
-                7,
-                -7,
-                3,
-                2,
-                1,
-                0,
-                -9,
-                5,
-            ],
+        check(&[
+            i32::MIN,
             i32::MAX,
-        );
-        check(
-            &[
-                0,
-                u32::MAX,
-                1,
-                u32::MAX - 1,
-                0,
-                9,
-                8,
-                7,
-                6,
-                5,
-                4,
-                3,
-                2,
-                1,
-                0,
-                u32::MAX,
-            ],
+            0,
+            -1,
+            1,
+            i32::MIN,
+            i32::MAX,
+            7,
+            7,
+            -7,
+            3,
+            2,
+            1,
+            0,
+            -9,
+            5,
+        ]);
+        check(&[
+            0,
             u32::MAX,
-        );
-        check(
-            &[
-                i64::MIN,
-                i64::MAX,
-                0,
-                -1,
-                1,
-                i64::MIN,
-                4,
-                3,
-                2,
-                1,
-                0,
-                -1,
-                -2,
-                -3,
-                -4,
-                9,
-            ],
+            1,
+            u32::MAX - 1,
+            0,
+            9,
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0,
+            u32::MAX,
+        ]);
+        check(&[
+            i64::MIN,
             i64::MAX,
-        );
-        check(
-            &[
-                0,
-                u64::MAX,
-                1,
-                2,
-                3,
-                4,
-                5,
-                6,
-                7,
-                8,
-                9,
-                10,
-                11,
-                12,
-                u64::MAX,
-                0,
-            ],
+            0,
+            -1,
+            1,
+            i64::MIN,
+            4,
+            3,
+            2,
+            1,
+            0,
+            -1,
+            -2,
+            -3,
+            -4,
+            9,
+        ]);
+        check(&[
+            0,
             u64::MAX,
-        );
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            u64::MAX,
+            0,
+        ]);
     }
 }
