@@ -1,0 +1,307 @@
+elem,heap,n,workload,ops,repeat,nanos,push_comparisons,pop_comparisons,branch_misses,l1_cache_misses,hw_cache_misses,hw_cache_references,l3_cache_misses
+i32,quickheap::SimdQuickHeap<i32>,8192,bench::workloads::HeapSort,8192,0,125546.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,quickheap::SimdQuickHeap<i32>,8192,bench::workloads::HeapSort,8192,1,111861.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,quickheap::SimdQuickHeap<i32>,8192,bench::workloads::HeapSort,8192,2,111033.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,quickheap::SimdQuickHeap<i32>,8192,bench::workloads::MonotoneConstantSize,81920,0,1276166.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,quickheap::SimdQuickHeap<i32>,8192,bench::workloads::MonotoneConstantSize,81920,1,1273481.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,quickheap::SimdQuickHeap<i32>,8192,bench::workloads::MonotoneConstantSize,81920,2,1258036.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,quickheap::SimdQuickHeap<i32>,8192,bench::workloads::MonotoneWiggle,24576,0,412811.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,quickheap::SimdQuickHeap<i32>,8192,bench::workloads::MonotoneWiggle,24576,1,411596.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,quickheap::SimdQuickHeap<i32>,8192,bench::workloads::MonotoneWiggle,24576,2,410743.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,quickheap::SimdQuickHeap<i32>,8192,bench::workloads::RandomWiggle,24576,0,346412.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,quickheap::SimdQuickHeap<i32>,8192,bench::workloads::RandomWiggle,24576,1,347662.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,quickheap::SimdQuickHeap<i32>,8192,bench::workloads::RandomWiggle,24576,2,345230.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201>",8192,bench::workloads::HeapSort,8192,0,87081.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201>",8192,bench::workloads::HeapSort,8192,1,86491.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201>",8192,bench::workloads::HeapSort,8192,2,85595.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201>",8192,bench::workloads::MonotoneConstantSize,81920,0,966011.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201>",8192,bench::workloads::MonotoneConstantSize,81920,1,912084.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201>",8192,bench::workloads::MonotoneConstantSize,81920,2,904102.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201>",8192,bench::workloads::MonotoneWiggle,24576,0,317054.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201>",8192,bench::workloads::MonotoneWiggle,24576,1,312888.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201>",8192,bench::workloads::MonotoneWiggle,24576,2,308071.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201>",8192,bench::workloads::RandomWiggle,24576,0,252051.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201>",8192,bench::workloads::RandomWiggle,24576,1,248749.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201>",8192,bench::workloads::RandomWiggle,24576,2,252329.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217>",8192,bench::workloads::HeapSort,8192,0,78988.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217>",8192,bench::workloads::HeapSort,8192,1,77331.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217>",8192,bench::workloads::HeapSort,8192,2,77646.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217>",8192,bench::workloads::MonotoneConstantSize,81920,0,803848.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217>",8192,bench::workloads::MonotoneConstantSize,81920,1,829178.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217>",8192,bench::workloads::MonotoneConstantSize,81920,2,808830.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217>",8192,bench::workloads::MonotoneWiggle,24576,0,289882.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217>",8192,bench::workloads::MonotoneWiggle,24576,1,283423.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217>",8192,bench::workloads::MonotoneWiggle,24576,2,291280.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217>",8192,bench::workloads::RandomWiggle,24576,0,239868.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217>",8192,bench::workloads::RandomWiggle,24576,1,238736.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217>",8192,bench::workloads::RandomWiggle,24576,2,235331.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219>",8192,bench::workloads::HeapSort,8192,0,81437.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219>",8192,bench::workloads::HeapSort,8192,1,80771.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219>",8192,bench::workloads::HeapSort,8192,2,80339.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219>",8192,bench::workloads::MonotoneConstantSize,81920,0,842366.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219>",8192,bench::workloads::MonotoneConstantSize,81920,1,844913.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219>",8192,bench::workloads::MonotoneConstantSize,81920,2,819636.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219>",8192,bench::workloads::MonotoneWiggle,24576,0,290874.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219>",8192,bench::workloads::MonotoneWiggle,24576,1,288590.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219>",8192,bench::workloads::MonotoneWiggle,24576,2,296660.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219>",8192,bench::workloads::RandomWiggle,24576,0,242346.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219>",8192,bench::workloads::RandomWiggle,24576,1,250024.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219>",8192,bench::workloads::RandomWiggle,24576,2,251214.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan>",8192,bench::workloads::HeapSort,8192,0,953328.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan>",8192,bench::workloads::HeapSort,8192,1,947833.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan>",8192,bench::workloads::HeapSort,8192,2,965058.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan>",8192,bench::workloads::MonotoneConstantSize,81920,0,9816467.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan>",8192,bench::workloads::MonotoneConstantSize,81920,1,9778548.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan>",8192,bench::workloads::MonotoneConstantSize,81920,2,9752095.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan>",8192,bench::workloads::MonotoneWiggle,24576,0,2841269.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan>",8192,bench::workloads::MonotoneWiggle,24576,1,2828685.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan>",8192,bench::workloads::MonotoneWiggle,24576,2,2847549.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan>",8192,bench::workloads::RandomWiggle,24576,0,2181720.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan>",8192,bench::workloads::RandomWiggle,24576,1,2157799.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan>",8192,bench::workloads::RandomWiggle,24576,2,2171365.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512>",8192,bench::workloads::HeapSort,8192,0,121948.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512>",8192,bench::workloads::HeapSort,8192,1,122044.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512>",8192,bench::workloads::HeapSort,8192,2,119945.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512>",8192,bench::workloads::MonotoneConstantSize,81920,0,1354351.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512>",8192,bench::workloads::MonotoneConstantSize,81920,1,1337810.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512>",8192,bench::workloads::MonotoneConstantSize,81920,2,1370862.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512>",8192,bench::workloads::MonotoneWiggle,24576,0,428291.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512>",8192,bench::workloads::MonotoneWiggle,24576,1,424019.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512>",8192,bench::workloads::MonotoneWiggle,24576,2,417669.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512>",8192,bench::workloads::RandomWiggle,24576,0,409421.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512>",8192,bench::workloads::RandomWiggle,24576,1,412338.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512>",8192,bench::workloads::RandomWiggle,24576,2,390673.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::sequence_heap::SequenceHeapI32,8192,bench::workloads::HeapSort,8192,0,272503.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::sequence_heap::SequenceHeapI32,8192,bench::workloads::HeapSort,8192,1,272485.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::sequence_heap::SequenceHeapI32,8192,bench::workloads::HeapSort,8192,2,274802.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::sequence_heap::SequenceHeapI32,8192,bench::workloads::MonotoneConstantSize,81920,0,3016982.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::sequence_heap::SequenceHeapI32,8192,bench::workloads::MonotoneConstantSize,81920,1,3016241.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::sequence_heap::SequenceHeapI32,8192,bench::workloads::MonotoneConstantSize,81920,2,3005598.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::sequence_heap::SequenceHeapI32,8192,bench::workloads::MonotoneWiggle,24576,0,805419.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::sequence_heap::SequenceHeapI32,8192,bench::workloads::MonotoneWiggle,24576,1,809905.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::sequence_heap::SequenceHeapI32,8192,bench::workloads::MonotoneWiggle,24576,2,808732.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::sequence_heap::SequenceHeapI32,8192,bench::workloads::RandomWiggle,24576,0,614748.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::sequence_heap::SequenceHeapI32,8192,bench::workloads::RandomWiggle,24576,1,588756.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::sequence_heap::SequenceHeapI32,8192,bench::workloads::RandomWiggle,24576,2,621061.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::s3q::S3qHeapI32,8192,bench::workloads::HeapSort,8192,0,209884.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::s3q::S3qHeapI32,8192,bench::workloads::HeapSort,8192,1,212170.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::s3q::S3qHeapI32,8192,bench::workloads::HeapSort,8192,2,212650.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::s3q::S3qHeapI32,8192,bench::workloads::MonotoneConstantSize,81920,0,1688707.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::s3q::S3qHeapI32,8192,bench::workloads::MonotoneConstantSize,81920,1,1629019.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::s3q::S3qHeapI32,8192,bench::workloads::MonotoneConstantSize,81920,2,1592887.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::s3q::S3qHeapI32,8192,bench::workloads::MonotoneWiggle,24576,0,539227.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::s3q::S3qHeapI32,8192,bench::workloads::MonotoneWiggle,24576,1,533356.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::s3q::S3qHeapI32,8192,bench::workloads::MonotoneWiggle,24576,2,535224.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::s3q::S3qHeapI32,8192,bench::workloads::RandomWiggle,24576,0,552447.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::s3q::S3qHeapI32,8192,bench::workloads::RandomWiggle,24576,1,549415.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::s3q::S3qHeapI32,8192,bench::workloads::RandomWiggle,24576,2,546998.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::original_quickheap::OriginalQuickHeapI32,8192,bench::workloads::HeapSort,8192,0,327465.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::original_quickheap::OriginalQuickHeapI32,8192,bench::workloads::HeapSort,8192,1,325604.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::original_quickheap::OriginalQuickHeapI32,8192,bench::workloads::HeapSort,8192,2,326192.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::original_quickheap::OriginalQuickHeapI32,8192,bench::workloads::MonotoneConstantSize,81920,0,3657758.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::original_quickheap::OriginalQuickHeapI32,8192,bench::workloads::MonotoneConstantSize,81920,1,3743680.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::original_quickheap::OriginalQuickHeapI32,8192,bench::workloads::MonotoneConstantSize,81920,2,3657492.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::original_quickheap::OriginalQuickHeapI32,8192,bench::workloads::MonotoneWiggle,24576,0,1071603.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::original_quickheap::OriginalQuickHeapI32,8192,bench::workloads::MonotoneWiggle,24576,1,1053578.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::original_quickheap::OriginalQuickHeapI32,8192,bench::workloads::MonotoneWiggle,24576,2,1092899.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::original_quickheap::OriginalQuickHeapI32,8192,bench::workloads::RandomWiggle,24576,0,1114813.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::original_quickheap::OriginalQuickHeapI32,8192,bench::workloads::RandomWiggle,24576,1,1140927.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::original_quickheap::OriginalQuickHeapI32,8192,bench::workloads::RandomWiggle,24576,2,1180644.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::radix_heap::RadixHeapI32,8192,bench::workloads::HeapSort,8192,0,237081.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::radix_heap::RadixHeapI32,8192,bench::workloads::HeapSort,8192,1,242736.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::radix_heap::RadixHeapI32,8192,bench::workloads::HeapSort,8192,2,254554.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::radix_heap::RadixHeapI32,8192,bench::workloads::MonotoneConstantSize,81920,0,2359396.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::radix_heap::RadixHeapI32,8192,bench::workloads::MonotoneConstantSize,81920,1,2355215.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::radix_heap::RadixHeapI32,8192,bench::workloads::MonotoneConstantSize,81920,2,2361996.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::radix_heap::RadixHeapI32,8192,bench::workloads::MonotoneWiggle,24576,0,786921.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::radix_heap::RadixHeapI32,8192,bench::workloads::MonotoneWiggle,24576,1,752878.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,bench::radix_heap::RadixHeapI32,8192,bench::workloads::MonotoneWiggle,24576,2,733555.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>,8192,bench::workloads::HeapSort,8192,0,201500.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>,8192,bench::workloads::HeapSort,8192,1,208485.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>,8192,bench::workloads::HeapSort,8192,2,218802.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>,8192,bench::workloads::MonotoneConstantSize,81920,0,1972707.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>,8192,bench::workloads::MonotoneConstantSize,81920,1,1984554.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>,8192,bench::workloads::MonotoneConstantSize,81920,2,1975080.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>,8192,bench::workloads::MonotoneWiggle,24576,0,565261.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>,8192,bench::workloads::MonotoneWiggle,24576,1,561567.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>,8192,bench::workloads::MonotoneWiggle,24576,2,558716.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>,8192,bench::workloads::RandomWiggle,24576,0,619203.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>,8192,bench::workloads::RandomWiggle,24576,1,613914.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>,8192,bench::workloads::RandomWiggle,24576,2,621117.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>",8192,bench::workloads::HeapSort,8192,0,169740.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>",8192,bench::workloads::HeapSort,8192,1,161662.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>",8192,bench::workloads::HeapSort,8192,2,152281.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>",8192,bench::workloads::MonotoneConstantSize,81920,0,1662270.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>",8192,bench::workloads::MonotoneConstantSize,81920,1,1660265.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>",8192,bench::workloads::MonotoneConstantSize,81920,2,1665244.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>",8192,bench::workloads::MonotoneWiggle,24576,0,443314.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>",8192,bench::workloads::MonotoneWiggle,24576,1,438839.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>",8192,bench::workloads::MonotoneWiggle,24576,2,438733.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>",8192,bench::workloads::RandomWiggle,24576,0,644866.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>",8192,bench::workloads::RandomWiggle,24576,1,645815.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,"orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>",8192,bench::workloads::RandomWiggle,24576,2,645427.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,weakheap::WeakHeap<core::cmp::Reverse<i32>>,8192,bench::workloads::HeapSort,8192,0,455326.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,weakheap::WeakHeap<core::cmp::Reverse<i32>>,8192,bench::workloads::HeapSort,8192,1,455311.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,weakheap::WeakHeap<core::cmp::Reverse<i32>>,8192,bench::workloads::HeapSort,8192,2,452503.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,weakheap::WeakHeap<core::cmp::Reverse<i32>>,8192,bench::workloads::MonotoneConstantSize,81920,0,4640613.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,weakheap::WeakHeap<core::cmp::Reverse<i32>>,8192,bench::workloads::MonotoneConstantSize,81920,1,4634649.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,weakheap::WeakHeap<core::cmp::Reverse<i32>>,8192,bench::workloads::MonotoneConstantSize,81920,2,4665569.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,weakheap::WeakHeap<core::cmp::Reverse<i32>>,8192,bench::workloads::MonotoneWiggle,24576,0,1466120.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,weakheap::WeakHeap<core::cmp::Reverse<i32>>,8192,bench::workloads::MonotoneWiggle,24576,1,1462408.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,weakheap::WeakHeap<core::cmp::Reverse<i32>>,8192,bench::workloads::MonotoneWiggle,24576,2,1456769.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,weakheap::WeakHeap<core::cmp::Reverse<i32>>,8192,bench::workloads::RandomWiggle,24576,0,1432010.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,weakheap::WeakHeap<core::cmp::Reverse<i32>>,8192,bench::workloads::RandomWiggle,24576,1,1425935.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i32,weakheap::WeakHeap<core::cmp::Reverse<i32>>,8192,bench::workloads::RandomWiggle,24576,2,1428062.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,quickheap::SimdQuickHeap<i64>,8192,bench::workloads::HeapSort,8192,0,134945.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,quickheap::SimdQuickHeap<i64>,8192,bench::workloads::HeapSort,8192,1,123614.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,quickheap::SimdQuickHeap<i64>,8192,bench::workloads::HeapSort,8192,2,121710.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,quickheap::SimdQuickHeap<i64>,8192,bench::workloads::MonotoneConstantSize,81920,0,1419255.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,quickheap::SimdQuickHeap<i64>,8192,bench::workloads::MonotoneConstantSize,81920,1,1400826.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,quickheap::SimdQuickHeap<i64>,8192,bench::workloads::MonotoneConstantSize,81920,2,1409369.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,quickheap::SimdQuickHeap<i64>,8192,bench::workloads::MonotoneWiggle,24576,0,446598.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,quickheap::SimdQuickHeap<i64>,8192,bench::workloads::MonotoneWiggle,24576,1,444410.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,quickheap::SimdQuickHeap<i64>,8192,bench::workloads::MonotoneWiggle,24576,2,451289.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,quickheap::SimdQuickHeap<i64>,8192,bench::workloads::RandomWiggle,24576,0,379284.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,quickheap::SimdQuickHeap<i64>,8192,bench::workloads::RandomWiggle,24576,1,376294.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,quickheap::SimdQuickHeap<i64>,8192,bench::workloads::RandomWiggle,24576,2,378296.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201>",8192,bench::workloads::HeapSort,8192,0,94951.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201>",8192,bench::workloads::HeapSort,8192,1,95740.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201>",8192,bench::workloads::HeapSort,8192,2,93633.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201>",8192,bench::workloads::MonotoneConstantSize,81920,0,981796.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201>",8192,bench::workloads::MonotoneConstantSize,81920,1,988250.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201>",8192,bench::workloads::MonotoneConstantSize,81920,2,981005.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201>",8192,bench::workloads::MonotoneWiggle,24576,0,350417.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201>",8192,bench::workloads::MonotoneWiggle,24576,1,349057.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201>",8192,bench::workloads::MonotoneWiggle,24576,2,342714.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201>",8192,bench::workloads::RandomWiggle,24576,0,283224.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201>",8192,bench::workloads::RandomWiggle,24576,1,273925.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201>",8192,bench::workloads::RandomWiggle,24576,2,268886.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217>",8192,bench::workloads::HeapSort,8192,0,90262.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217>",8192,bench::workloads::HeapSort,8192,1,88948.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217>",8192,bench::workloads::HeapSort,8192,2,90006.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217>",8192,bench::workloads::MonotoneConstantSize,81920,0,946961.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217>",8192,bench::workloads::MonotoneConstantSize,81920,1,922167.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217>",8192,bench::workloads::MonotoneConstantSize,81920,2,928189.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217>",8192,bench::workloads::MonotoneWiggle,24576,0,328529.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217>",8192,bench::workloads::MonotoneWiggle,24576,1,319651.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217>",8192,bench::workloads::MonotoneWiggle,24576,2,341810.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217>",8192,bench::workloads::RandomWiggle,24576,0,268446.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217>",8192,bench::workloads::RandomWiggle,24576,1,263846.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217>",8192,bench::workloads::RandomWiggle,24576,2,258777.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219>",8192,bench::workloads::HeapSort,8192,0,92082.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219>",8192,bench::workloads::HeapSort,8192,1,95146.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219>",8192,bench::workloads::HeapSort,8192,2,88955.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219>",8192,bench::workloads::MonotoneConstantSize,81920,0,941385.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219>",8192,bench::workloads::MonotoneConstantSize,81920,1,943896.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219>",8192,bench::workloads::MonotoneConstantSize,81920,2,938241.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219>",8192,bench::workloads::MonotoneWiggle,24576,0,349820.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219>",8192,bench::workloads::MonotoneWiggle,24576,1,323650.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219>",8192,bench::workloads::MonotoneWiggle,24576,2,330879.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219>",8192,bench::workloads::RandomWiggle,24576,0,262974.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219>",8192,bench::workloads::RandomWiggle,24576,1,278984.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219>",8192,bench::workloads::RandomWiggle,24576,2,269885.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan>",8192,bench::workloads::HeapSort,8192,0,1004158.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan>",8192,bench::workloads::HeapSort,8192,1,993411.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan>",8192,bench::workloads::HeapSort,8192,2,977697.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan>",8192,bench::workloads::MonotoneConstantSize,81920,0,10039003.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan>",8192,bench::workloads::MonotoneConstantSize,81920,1,9962091.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan>",8192,bench::workloads::MonotoneConstantSize,81920,2,10175831.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan>",8192,bench::workloads::MonotoneWiggle,24576,0,2898033.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan>",8192,bench::workloads::MonotoneWiggle,24576,1,2908263.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan>",8192,bench::workloads::MonotoneWiggle,24576,2,2920004.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan>",8192,bench::workloads::RandomWiggle,24576,0,2214693.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan>",8192,bench::workloads::RandomWiggle,24576,1,2183931.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan>",8192,bench::workloads::RandomWiggle,24576,2,2167351.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512>",8192,bench::workloads::HeapSort,8192,0,137225.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512>",8192,bench::workloads::HeapSort,8192,1,133041.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512>",8192,bench::workloads::HeapSort,8192,2,129018.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512>",8192,bench::workloads::MonotoneConstantSize,81920,0,1472462.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512>",8192,bench::workloads::MonotoneConstantSize,81920,1,1457815.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512>",8192,bench::workloads::MonotoneConstantSize,81920,2,1503246.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512>",8192,bench::workloads::MonotoneWiggle,24576,0,469674.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512>",8192,bench::workloads::MonotoneWiggle,24576,1,471864.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512>",8192,bench::workloads::MonotoneWiggle,24576,2,474490.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512>",8192,bench::workloads::RandomWiggle,24576,0,439903.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512>",8192,bench::workloads::RandomWiggle,24576,1,461193.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512>",8192,bench::workloads::RandomWiggle,24576,2,423287.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::sequence_heap::SequenceHeapI64,8192,bench::workloads::HeapSort,8192,0,297611.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::sequence_heap::SequenceHeapI64,8192,bench::workloads::HeapSort,8192,1,298377.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::sequence_heap::SequenceHeapI64,8192,bench::workloads::HeapSort,8192,2,297882.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::sequence_heap::SequenceHeapI64,8192,bench::workloads::MonotoneConstantSize,81920,0,3306949.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::sequence_heap::SequenceHeapI64,8192,bench::workloads::MonotoneConstantSize,81920,1,3309599.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::sequence_heap::SequenceHeapI64,8192,bench::workloads::MonotoneConstantSize,81920,2,3335052.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::sequence_heap::SequenceHeapI64,8192,bench::workloads::MonotoneWiggle,24576,0,914297.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::sequence_heap::SequenceHeapI64,8192,bench::workloads::MonotoneWiggle,24576,1,898139.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::sequence_heap::SequenceHeapI64,8192,bench::workloads::MonotoneWiggle,24576,2,901639.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::sequence_heap::SequenceHeapI64,8192,bench::workloads::RandomWiggle,24576,0,674906.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::sequence_heap::SequenceHeapI64,8192,bench::workloads::RandomWiggle,24576,1,659111.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::sequence_heap::SequenceHeapI64,8192,bench::workloads::RandomWiggle,24576,2,679629.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::s3q::S3qHeapI64,8192,bench::workloads::HeapSort,8192,0,216149.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::s3q::S3qHeapI64,8192,bench::workloads::HeapSort,8192,1,214750.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::s3q::S3qHeapI64,8192,bench::workloads::HeapSort,8192,2,214714.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::s3q::S3qHeapI64,8192,bench::workloads::MonotoneConstantSize,81920,0,1766960.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::s3q::S3qHeapI64,8192,bench::workloads::MonotoneConstantSize,81920,1,1816284.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::s3q::S3qHeapI64,8192,bench::workloads::MonotoneConstantSize,81920,2,1855525.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::s3q::S3qHeapI64,8192,bench::workloads::MonotoneWiggle,24576,0,537553.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::s3q::S3qHeapI64,8192,bench::workloads::MonotoneWiggle,24576,1,559199.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::s3q::S3qHeapI64,8192,bench::workloads::MonotoneWiggle,24576,2,538142.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::s3q::S3qHeapI64,8192,bench::workloads::RandomWiggle,24576,0,557213.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::s3q::S3qHeapI64,8192,bench::workloads::RandomWiggle,24576,1,567796.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::s3q::S3qHeapI64,8192,bench::workloads::RandomWiggle,24576,2,555037.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::original_quickheap::OriginalQuickHeapI64,8192,bench::workloads::HeapSort,8192,0,318758.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::original_quickheap::OriginalQuickHeapI64,8192,bench::workloads::HeapSort,8192,1,322930.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::original_quickheap::OriginalQuickHeapI64,8192,bench::workloads::HeapSort,8192,2,325473.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::original_quickheap::OriginalQuickHeapI64,8192,bench::workloads::MonotoneConstantSize,81920,0,3596271.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::original_quickheap::OriginalQuickHeapI64,8192,bench::workloads::MonotoneConstantSize,81920,1,3616593.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::original_quickheap::OriginalQuickHeapI64,8192,bench::workloads::MonotoneConstantSize,81920,2,3628886.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::original_quickheap::OriginalQuickHeapI64,8192,bench::workloads::MonotoneWiggle,24576,0,1073247.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::original_quickheap::OriginalQuickHeapI64,8192,bench::workloads::MonotoneWiggle,24576,1,1062101.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::original_quickheap::OriginalQuickHeapI64,8192,bench::workloads::MonotoneWiggle,24576,2,1056517.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::original_quickheap::OriginalQuickHeapI64,8192,bench::workloads::RandomWiggle,24576,0,1125794.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::original_quickheap::OriginalQuickHeapI64,8192,bench::workloads::RandomWiggle,24576,1,1111393.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::original_quickheap::OriginalQuickHeapI64,8192,bench::workloads::RandomWiggle,24576,2,1096725.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::radix_heap::RadixHeapI64,8192,bench::workloads::HeapSort,8192,0,302002.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::radix_heap::RadixHeapI64,8192,bench::workloads::HeapSort,8192,1,300398.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::radix_heap::RadixHeapI64,8192,bench::workloads::HeapSort,8192,2,306247.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::radix_heap::RadixHeapI64,8192,bench::workloads::MonotoneConstantSize,81920,0,2832085.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::radix_heap::RadixHeapI64,8192,bench::workloads::MonotoneConstantSize,81920,1,2883065.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::radix_heap::RadixHeapI64,8192,bench::workloads::MonotoneConstantSize,81920,2,2844029.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::radix_heap::RadixHeapI64,8192,bench::workloads::MonotoneWiggle,24576,0,908016.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::radix_heap::RadixHeapI64,8192,bench::workloads::MonotoneWiggle,24576,1,862513.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,bench::radix_heap::RadixHeapI64,8192,bench::workloads::MonotoneWiggle,24576,2,872131.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>,8192,bench::workloads::HeapSort,8192,0,220212.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>,8192,bench::workloads::HeapSort,8192,1,215026.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>,8192,bench::workloads::HeapSort,8192,2,220368.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>,8192,bench::workloads::MonotoneConstantSize,81920,0,2070904.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>,8192,bench::workloads::MonotoneConstantSize,81920,1,2077597.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>,8192,bench::workloads::MonotoneConstantSize,81920,2,2072786.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>,8192,bench::workloads::MonotoneWiggle,24576,0,567455.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>,8192,bench::workloads::MonotoneWiggle,24576,1,572860.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>,8192,bench::workloads::MonotoneWiggle,24576,2,570912.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>,8192,bench::workloads::RandomWiggle,24576,0,623005.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>,8192,bench::workloads::RandomWiggle,24576,1,624872.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>,8192,bench::workloads::RandomWiggle,24576,2,620902.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>",8192,bench::workloads::HeapSort,8192,0,154186.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>",8192,bench::workloads::HeapSort,8192,1,155047.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>",8192,bench::workloads::HeapSort,8192,2,155321.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>",8192,bench::workloads::MonotoneConstantSize,81920,0,1701560.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>",8192,bench::workloads::MonotoneConstantSize,81920,1,1704923.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>",8192,bench::workloads::MonotoneConstantSize,81920,2,1706132.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>",8192,bench::workloads::MonotoneWiggle,24576,0,431250.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>",8192,bench::workloads::MonotoneWiggle,24576,1,431103.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>",8192,bench::workloads::MonotoneWiggle,24576,2,429282.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>",8192,bench::workloads::RandomWiggle,24576,0,644825.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>",8192,bench::workloads::RandomWiggle,24576,1,645934.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,"orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>",8192,bench::workloads::RandomWiggle,24576,2,638768.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,weakheap::WeakHeap<core::cmp::Reverse<i64>>,8192,bench::workloads::HeapSort,8192,0,455481.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,weakheap::WeakHeap<core::cmp::Reverse<i64>>,8192,bench::workloads::HeapSort,8192,1,449603.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,weakheap::WeakHeap<core::cmp::Reverse<i64>>,8192,bench::workloads::HeapSort,8192,2,453491.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,weakheap::WeakHeap<core::cmp::Reverse<i64>>,8192,bench::workloads::MonotoneConstantSize,81920,0,4670439.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,weakheap::WeakHeap<core::cmp::Reverse<i64>>,8192,bench::workloads::MonotoneConstantSize,81920,1,4662015.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,weakheap::WeakHeap<core::cmp::Reverse<i64>>,8192,bench::workloads::MonotoneConstantSize,81920,2,4648789.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,weakheap::WeakHeap<core::cmp::Reverse<i64>>,8192,bench::workloads::MonotoneWiggle,24576,0,1467053.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,weakheap::WeakHeap<core::cmp::Reverse<i64>>,8192,bench::workloads::MonotoneWiggle,24576,1,1466367.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,weakheap::WeakHeap<core::cmp::Reverse<i64>>,8192,bench::workloads::MonotoneWiggle,24576,2,1450172.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,weakheap::WeakHeap<core::cmp::Reverse<i64>>,8192,bench::workloads::RandomWiggle,24576,0,1442279.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,weakheap::WeakHeap<core::cmp::Reverse<i64>>,8192,bench::workloads::RandomWiggle,24576,1,1449541.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+i64,weakheap::WeakHeap<core::cmp::Reverse<i64>>,8192,bench::workloads::RandomWiggle,24576,2,1435246.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

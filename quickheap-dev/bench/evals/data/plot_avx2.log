@@ -1,416 +1,416 @@
-quickheap::SimdQuickHeap<i32>                                          i32       1024     1.80     1.46     1.71     1.58
-quickheap::SimdQuickHeap<i32>                                          i32       2048     1.28     1.41     1.53     1.43
-quickheap::SimdQuickHeap<i32>                                          i32       4096     1.20     1.27     1.40     1.29
-quickheap::SimdQuickHeap<i32>                                          i32       8192     1.08     1.20     1.28     1.21
-quickheap::SimdQuickHeap<i32>                                          i32      16384     0.99     1.10     1.20     1.12
-quickheap::SimdQuickHeap<i32>                                          i32      32768     0.91     1.07     1.13     1.04
-quickheap::SimdQuickHeap<i32>                                          i32      65536     0.88     1.03     1.07     1.01
-quickheap::SimdQuickHeap<i32>                                          i32     131072     0.83     0.98     1.02     0.94
-quickheap::SimdQuickHeap<i32>                                          i32     262144     0.80     0.93     0.97     0.87
-quickheap::SimdQuickHeap<i32>                                          i32     524288     0.77     0.90     0.94     0.83
-quickheap::SimdQuickHeap<i32>                                          i32    1048576     0.74     0.88     0.98     0.81
-quickheap::SimdQuickHeap<i32>                                          i32    2097152     0.73     0.88     0.91     0.79
-quickheap::SimdQuickHeap<i32>                                          i32    4194304     0.82     0.87     0.94     0.80
-quickheap::SimdQuickHeap<i32>                                          i32    8388608     0.86     0.85     0.93     0.78
-quickheap::SimdQuickHeap<i32>                                          i32   16777216     0.84     0.85     0.92     0.77
-quickheap::SimdQuickHeap<i32>                                          i32   33554432     0.81     0.82     0.88     0.74
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32       1024     1.32     1.19     1.34     1.28
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32       2048     1.04     1.02     1.20     1.12
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32       4096     0.92     0.91     1.05     0.98
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32       8192     0.83     0.84     1.01     0.90
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32      16384     0.76     0.80     0.91     0.82
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32      32768     0.71     0.74     0.85     0.77
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32      65536     0.68     0.74     0.81     0.72
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32     131072     0.64     0.70     0.77     0.68
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32     262144     0.61     0.66     0.75     0.65
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32     524288     0.60     0.64     0.72     0.62
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32    1048576     0.57     0.75     0.82     0.62
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32    2097152     0.55     0.73     0.80     0.60
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32    4194304     0.65     0.62     0.71     0.59
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32    8388608     0.67     0.61     0.73     0.56
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32   16777216     0.65     0.61     0.70     0.56
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32   33554432     0.64     0.61     0.69     0.54
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32       1024     1.17     0.99     1.29     1.25
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32       2048     0.92     0.88     1.13     1.06
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32       4096     0.80     0.83     1.05     0.95
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32       8192     0.74     0.98     1.08     0.90
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32      16384     0.69     0.93     1.05     0.84
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32      32768     0.65     0.85     0.95     0.78
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32      65536     0.61     0.84     0.90     0.72
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32     131072     0.58     0.78     0.85     0.69
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32     262144     0.56     0.75     0.70     0.62
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32     524288     0.54     0.60     0.67     0.60
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32    1048576     0.52     0.59     0.65     0.58
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32    2097152     0.51     0.58     0.67     0.56
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32    4194304     0.63     0.59     0.72     0.57
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32    8388608     0.62     0.57     0.68     0.56
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32   16777216     0.59     0.57     0.67     0.54
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32   33554432     0.59     0.56     0.65     0.52
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32       1024     3.16     0.99     1.32     1.23
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32       2048     0.89     0.91     1.11     1.05
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32       4096     0.84     0.83     1.03     0.95
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32       8192     0.74     0.78     0.93     0.87
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32      16384     0.70     0.74     0.85     0.79
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32      32768     0.66     0.69     0.80     0.75
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32      65536     0.61     0.67     0.76     0.71
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32     131072     0.59     0.66     0.73     0.66
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32     262144     0.56     0.61     0.70     0.63
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32     524288     0.54     0.60     0.67     0.60
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32    1048576     0.52     0.58     0.65     0.57
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32    2097152     0.51     0.58     0.65     0.57
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32    4194304     0.60     0.59     0.70     0.57
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32    8388608     0.62     0.58     0.68     0.54
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32   16777216     0.61     0.57     0.66     0.54
-quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32   33554432     0.60     0.57     0.65     0.52
-bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32       1024    11.05    10.75    10.45     8.31
-bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32       2048     9.89    10.20     9.72     7.73
-bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32       4096     9.43     9.63     9.35     7.26
-bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32       8192     9.09     9.15     8.82     6.72
-bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32      16384     8.50     8.73     8.44     6.39
-bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32      32768     8.23     8.34     8.07     6.08
-bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32      65536     7.93     8.02     7.80     5.80
-bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32     131072     7.56     7.73     7.51     5.47
-bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32     262144     7.38     7.48     7.28     5.26
-bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32     524288     7.14     7.27     7.08     5.11
-bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32    1048576     6.93     7.09     6.90     4.88
-bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32    2097152     6.80     6.91     6.76     4.79
-bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32    4194304     6.63     6.81     6.57     4.62
-bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32    8388608     6.64     6.82     6.55     4.55
-bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32   16777216     6.57     6.66     6.42     4.42
-bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32   33554432     6.45     6.51     6.33     4.29
-quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32       1024     1.70     1.56     1.74     1.74
-quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32       2048     1.38     1.40     1.56     1.51
-quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32       4096     1.24     1.29     1.42     1.35
-quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32       8192     1.15     1.22     1.31     1.25
-quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32      16384     1.05     1.17     1.24     1.16
-quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32      32768     1.00     1.10     1.16     1.11
-quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32      65536     0.94     1.07     1.11     1.03
-quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32     131072     0.89     1.01     1.06     0.99
-quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32     262144     0.86     0.98     1.01     0.94
-quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32     524288     0.83     0.95     0.97     0.90
-quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32    1048576     0.81     0.92     0.94     0.86
-quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32    2097152     0.78     0.92     0.94     0.84
-quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32    4194304     0.88     0.93     0.99     0.85
-quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32    8388608     0.89     0.90     0.96     0.84
-quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32   16777216     0.91     0.88     0.94     0.80
-quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32   33554432     0.88     0.85     0.91     0.78
-bench::sequence_heap::SequenceHeapI32                                  i32       1024     2.33     2.71     2.37     2.03
-bench::sequence_heap::SequenceHeapI32                                  i32       2048     2.31     2.84     2.35     2.08
-bench::sequence_heap::SequenceHeapI32                                  i32       4096     2.43     2.86     2.43     1.89
-bench::sequence_heap::SequenceHeapI32                                  i32       8192     2.57     2.85     2.56     1.84
-bench::sequence_heap::SequenceHeapI32                                  i32      16384     2.65     2.86     2.60     1.82
-bench::sequence_heap::SequenceHeapI32                                  i32      32768     2.65     2.83     2.62     1.76
-bench::sequence_heap::SequenceHeapI32                                  i32      65536     2.67     2.81     2.59     1.69
-bench::sequence_heap::SequenceHeapI32                                  i32     131072     2.62     2.91     2.64     1.65
-bench::sequence_heap::SequenceHeapI32                                  i32     262144     2.73     2.93     2.70     1.66
-bench::sequence_heap::SequenceHeapI32                                  i32     524288     2.77     2.95     2.74     1.65
-bench::sequence_heap::SequenceHeapI32                                  i32    1048576     2.82     2.96     2.75     1.63
-bench::sequence_heap::SequenceHeapI32                                  i32    2097152     2.82     2.96     2.76     1.60
-bench::sequence_heap::SequenceHeapI32                                  i32    4194304     2.82     2.94     2.76     1.58
-bench::sequence_heap::SequenceHeapI32                                  i32    8388608     2.84     2.99     2.81     1.58
-bench::sequence_heap::SequenceHeapI32                                  i32   16777216     2.92     3.00     2.82     1.56
-bench::sequence_heap::SequenceHeapI32                                  i32   33554432     2.94     2.95     2.85     1.55
-bench::s3q::S3qHeapI32                                                 i32       1024     2.46     1.75     1.94     2.17
-bench::s3q::S3qHeapI32                                                 i32       2048     2.50     1.59     1.96     2.05
-bench::s3q::S3qHeapI32                                                 i32       4096     2.22     1.64     1.88     1.91
-bench::s3q::S3qHeapI32                                                 i32       8192     1.99     1.59     1.69     1.75
-bench::s3q::S3qHeapI32                                                 i32      16384     1.74     1.44     1.58     1.58
-bench::s3q::S3qHeapI32                                                 i32      32768     1.62     1.37     1.48     1.45
-bench::s3q::S3qHeapI32                                                 i32      65536     1.49     1.34     1.39     1.35
-bench::s3q::S3qHeapI32                                                 i32     131072     1.46     1.50     1.39     1.30
-bench::s3q::S3qHeapI32                                                 i32     262144     1.49     1.49     1.40     1.25
-bench::s3q::S3qHeapI32                                                 i32     524288     1.46     1.44     1.38     1.22
-bench::s3q::S3qHeapI32                                                 i32    1048576     1.45     1.60     1.38     1.17
-bench::s3q::S3qHeapI32                                                 i32    2097152     1.46     1.46     1.52     1.13
-bench::s3q::S3qHeapI32                                                 i32    4194304     1.51     1.69     1.53     1.14
-bench::s3q::S3qHeapI32                                                 i32    8388608     1.46     1.53     1.45     1.10
-bench::s3q::S3qHeapI32                                                 i32   16777216     1.47     1.62     1.55     1.11
-bench::s3q::S3qHeapI32                                                 i32   33554432     1.59     1.68     1.57     1.12
-bench::original_quickheap::OriginalQuickHeapI32                        i32       1024     3.49     3.94     4.21     4.54
-bench::original_quickheap::OriginalQuickHeapI32                        i32       2048     3.30     3.72     3.73     4.00
-bench::original_quickheap::OriginalQuickHeapI32                        i32       4096     3.15     3.55     3.55     3.65
-bench::original_quickheap::OriginalQuickHeapI32                        i32       8192     3.14     3.41     3.38     3.56
-bench::original_quickheap::OriginalQuickHeapI32                        i32      16384     2.91     3.33     3.31     3.38
-bench::original_quickheap::OriginalQuickHeapI32                        i32      32768     2.88     3.21     3.16     3.23
-bench::original_quickheap::OriginalQuickHeapI32                        i32      65536     2.78     3.12     3.08     3.11
-bench::original_quickheap::OriginalQuickHeapI32                        i32     131072     2.77     3.10     3.03     3.08
-bench::original_quickheap::OriginalQuickHeapI32                        i32     262144     2.69     3.09     2.97     2.96
-bench::original_quickheap::OriginalQuickHeapI32                        i32     524288     2.68     3.00     2.92     2.95
-bench::original_quickheap::OriginalQuickHeapI32                        i32    1048576     2.67     2.99     2.90     2.85
-bench::original_quickheap::OriginalQuickHeapI32                        i32    2097152     2.65     2.94     2.92     2.87
-bench::original_quickheap::OriginalQuickHeapI32                        i32    4194304     2.62     2.91     2.90     2.69
-bench::original_quickheap::OriginalQuickHeapI32                        i32    8388608     2.62     2.84     2.84     2.66
-bench::original_quickheap::OriginalQuickHeapI32                        i32   16777216     2.61     2.79     2.78     2.64
-bench::original_quickheap::OriginalQuickHeapI32                        i32   33554432     2.59     2.70     2.74     2.62
-bench::radix_heap::RadixHeapI32                                        i32       1024     3.13     2.57     2.81
-bench::radix_heap::RadixHeapI32                                        i32       2048     2.72     2.56     2.70
-bench::radix_heap::RadixHeapI32                                        i32       4096     2.56     2.41     2.51
-bench::radix_heap::RadixHeapI32                                        i32       8192     2.39     2.27     2.33
-bench::radix_heap::RadixHeapI32                                        i32      16384     2.28     2.16     2.18
-bench::radix_heap::RadixHeapI32                                        i32      32768     2.11     2.03     2.07
-bench::radix_heap::RadixHeapI32                                        i32      65536     2.04     1.92     1.97
-bench::radix_heap::RadixHeapI32                                        i32     131072     1.89     1.86     1.89
-bench::radix_heap::RadixHeapI32                                        i32     262144     1.89     1.77     1.77
-bench::radix_heap::RadixHeapI32                                        i32     524288     1.74     1.72     1.72
-bench::radix_heap::RadixHeapI32                                        i32    1048576     1.69     1.67     1.65
-bench::radix_heap::RadixHeapI32                                        i32    2097152     1.68     1.61     1.61
-bench::radix_heap::RadixHeapI32                                        i32    4194304     1.61     1.56     1.55
-bench::radix_heap::RadixHeapI32                                        i32    8388608     1.62     1.45     1.49
-bench::radix_heap::RadixHeapI32                                        i32   16777216     1.58     1.28     1.42
-bench::radix_heap::RadixHeapI32                                        i32   33554432     1.55     1.13     1.29
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32       1024     2.22     2.00     2.13     2.07
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32       2048     2.15     1.93     1.86     2.00
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32       4096     2.10     1.88     1.80     1.97
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32       8192     1.84     1.77     1.74     1.94
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32      16384     1.70     1.46     1.74     1.91
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32      32768     1.78     1.49     1.62     1.88
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32      65536     1.71     1.49     1.59     1.81
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32     131072     1.72     1.62     1.61     1.85
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32     262144     1.79     1.82     1.70     1.86
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32     524288     1.92     2.01     1.84     1.93
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32    1048576     2.12     2.51     2.03     2.05
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32    2097152     2.56     3.15     2.41     2.27
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32    4194304     3.06     3.97     2.94     2.59
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32    8388608     3.97     5.82     3.72     3.15
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32   16777216     5.80     9.65     6.12     4.53
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32   33554432     8.99    13.52     7.94     5.61
-orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32       1024     1.71     1.74     1.61     2.42
-orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32       2048     1.62     1.48     1.61     2.12
-orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32       4096     1.48     1.28     1.37     1.98
-orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32       8192     1.45     1.58     1.34     2.02
-orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32      16384     1.47     1.45     1.40     1.99
-orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32      32768     1.42     1.32     1.35     1.88
-orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32      65536     1.42     1.62     1.37     1.87
-orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32     131072     1.50     1.56     1.48     1.89
-orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32     262144     1.52     1.49     1.49     1.84
-orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32     524288     1.56     1.82     1.53     1.87
-orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32    1048576     1.70     1.90     1.69     1.91
-orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32    2097152     1.81     2.02     1.79     1.94
-orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32    4194304     1.99     2.84     2.08     2.07
-orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32    8388608     2.68     4.52     2.65     2.34
-orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32   16777216     3.80     6.27     3.77     2.82
-orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32   33554432     5.18     8.44     5.28     3.51
-weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32       1024     4.57     4.62     5.10     5.03
-weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32       2048     4.49     4.50     4.73     4.83
-weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32       4096     4.45     4.37     4.80     4.75
-weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32       8192     4.29     4.32     4.68     4.60
-weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32      16384     4.23     4.27     4.52     4.45
-weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32      32768     4.23     4.37     4.54     4.26
-weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32      65536     4.29     4.43     4.60     4.16
-weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32     131072     4.34     4.73     4.64     4.07
-weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32     262144     4.47     5.01     4.83     4.05
-weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32     524288     4.63     5.12     4.88     4.15
-weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32    1048576     4.92     5.57     5.23     4.16
-weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32    2097152     5.65     6.42     5.78     4.36
-weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32    4194304     6.62     7.52     6.63     4.64
-weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32    8388608     7.87     9.59     7.73     5.16
-weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32   16777216     9.68    13.32     9.77     6.06
-weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32   33554432    12.78    18.01    13.24     7.63
-quickheap::SimdQuickHeap<i64>                                          i64       1024     1.90     1.64     1.83     1.83
-quickheap::SimdQuickHeap<i64>                                          i64       2048     1.42     1.49     1.63     1.61
-quickheap::SimdQuickHeap<i64>                                          i64       4096     1.26     1.37     1.50     1.45
-quickheap::SimdQuickHeap<i64>                                          i64       8192     1.19     1.35     1.39     1.32
-quickheap::SimdQuickHeap<i64>                                          i64      16384     1.11     1.27     1.32     1.25
-quickheap::SimdQuickHeap<i64>                                          i64      32768     1.04     1.20     1.25     1.18
-quickheap::SimdQuickHeap<i64>                                          i64      65536     0.97     1.14     1.20     1.11
-quickheap::SimdQuickHeap<i64>                                          i64     131072     0.96     1.10     1.15     1.04
-quickheap::SimdQuickHeap<i64>                                          i64     262144     0.92     1.07     1.12     1.00
-quickheap::SimdQuickHeap<i64>                                          i64     524288     0.92     1.07     1.08     0.97
-quickheap::SimdQuickHeap<i64>                                          i64    1048576     0.95     1.06     1.09     0.96
-quickheap::SimdQuickHeap<i64>                                          i64    2097152     1.12     1.10     1.08     1.05
-quickheap::SimdQuickHeap<i64>                                          i64    4194304     1.08     1.11     1.17     1.03
-quickheap::SimdQuickHeap<i64>                                          i64    8388608     1.15     1.11     1.14     1.07
-quickheap::SimdQuickHeap<i64>                                          i64   16777216     1.14     1.09     1.15     1.06
-quickheap::SimdQuickHeap<i64>                                          i64   33554432     1.13     1.09     1.14     1.01
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64       1024     1.66     1.24     1.45     1.51
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64       2048     1.11     1.15     1.28     1.26
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64       4096     0.98     1.12     1.15     1.10
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64       8192     0.89     0.98     1.09     1.01
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64      16384     0.86     0.92     1.03     0.94
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64      32768     0.81     0.89     0.98     0.89
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64      65536     0.77     0.85     0.95     0.88
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64     131072     0.75     0.82     0.92     0.80
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64     262144     0.73     0.80     0.88     0.76
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64     524288     0.73     0.79     0.86     0.74
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64    1048576     0.74     0.78     0.85     0.71
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64    2097152     0.89     0.82     0.87     0.70
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64    4194304     1.04     0.82     0.93     0.71
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64    8388608     0.89     0.82     0.92     0.73
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64   16777216     0.92     0.81     0.91     0.69
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64   33554432     0.91     0.82     0.90     0.69
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64       1024     1.45     1.20     1.44     1.46
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64       2048     1.02     1.08     1.23     1.24
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64       4096     0.96     0.96     1.10     1.11
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64       8192     0.85     0.93     1.06     1.02
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64      16384     0.82     0.87     1.00     0.94
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64      32768     0.77     0.84     0.93     0.87
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64      65536     0.72     0.81     0.91     0.82
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64     131072     0.70     0.78     0.88     0.78
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64     262144     0.68     0.76     0.84     0.75
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64     524288     0.69     0.74     0.83     0.72
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64    1048576     0.70     0.77     0.82     0.70
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64    2097152     0.69     0.79     0.84     0.71
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64    4194304     0.87     0.78     0.88     0.71
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64    8388608     0.87     0.80     0.89     0.72
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64   16777216     0.87     0.78     0.88     0.69
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64   33554432     0.88     0.79     0.87     0.68
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64       1024     1.40     1.18     1.41     1.41
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64       2048     1.05     1.05     1.26     1.20
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64       4096     0.95     0.99     1.14     1.09
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64       8192     0.86     0.97     1.06     1.01
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64      16384     0.81     0.88     0.97     0.94
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64      32768     0.78     0.85     0.95     0.89
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64      65536     0.73     0.82     0.90     0.83
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64     131072     0.71     0.79     0.87     0.80
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64     262144     0.69     0.77     0.85     0.74
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64     524288     0.69     0.75     0.83     0.71
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64    1048576     0.70     0.75     0.82     0.69
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64    2097152     0.69     0.79     0.83     0.72
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64    4194304     0.83     0.80     0.89     0.70
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64    8388608     0.87     0.79     0.90     0.72
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64   16777216     0.89     0.79     0.88     0.71
-quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64   33554432     0.89     0.80     0.88     0.67
-bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64       1024    11.17    10.93    10.58     8.48
-bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64       2048    10.36    10.40    10.09     7.99
-bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64       4096     9.53     9.86     9.70     7.45
-bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64       8192     9.22     9.28     9.27     6.90
-bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64      16384     8.81     8.88     8.93     6.55
-bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64      32768     8.38     8.50     8.56     6.13
-bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64      65536     8.09     8.18     8.22     5.79
-bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64     131072     7.77     7.85     7.91     5.57
-bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64     262144     7.53     7.63     7.64     5.35
-bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64     524288     7.31     7.52     7.46     5.15
-bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64    1048576     7.16     7.36     7.28     4.95
-bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64    2097152     6.99     7.38     7.14     4.86
-bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64    4194304     7.23     7.25     7.03     4.71
-bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64    8388608     7.12     7.26     6.90     4.68
-bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64   16777216     6.98     7.20     6.84     4.61
-bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64   33554432     6.98     7.13     6.82     4.45
-quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64       1024     1.84     1.67     1.75     1.76
-quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64       2048     1.54     1.57     1.64     1.63
-quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64       4096     1.32     1.42     1.54     1.46
-quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64       8192     1.26     1.34     1.43     1.31
-quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64      16384     1.15     1.29     1.34     1.29
-quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64      32768     1.09     1.26     1.28     1.22
-quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64      65536     1.04     1.21     1.25     1.15
-quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64     131072     1.01     1.18     1.20     1.08
-quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64     262144     0.99     1.14     1.16     1.04
-quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64     524288     0.99     1.12     1.13     1.04
-quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64    1048576     1.00     1.11     1.10     1.02
-quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64    2097152     1.19     1.14     1.12     1.03
-quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64    4194304     1.11     1.15     1.19     1.05
-quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64    8388608     1.18     1.14     1.18     1.09
-quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64   16777216     1.17     1.13     1.18     1.03
-quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64   33554432     1.16     1.13     1.16     1.06
-bench::sequence_heap::SequenceHeapI64                                  i64       1024     2.82     2.95     2.59     2.26
-bench::sequence_heap::SequenceHeapI64                                  i64       2048     2.55     3.06     2.66     2.14
-bench::sequence_heap::SequenceHeapI64                                  i64       4096     2.68     3.10     2.68     2.12
-bench::sequence_heap::SequenceHeapI64                                  i64       8192     2.83     3.13     2.79     2.13
-bench::sequence_heap::SequenceHeapI64                                  i64      16384     2.90     3.17     2.91     2.05
-bench::sequence_heap::SequenceHeapI64                                  i64      32768     2.95     3.11     2.86     1.98
-bench::sequence_heap::SequenceHeapI64                                  i64      65536     2.95     3.07     2.84     1.91
-bench::sequence_heap::SequenceHeapI64                                  i64     131072     2.88     3.19     2.90     1.86
-bench::sequence_heap::SequenceHeapI64                                  i64     262144     3.01     3.23     2.98     1.87
-bench::sequence_heap::SequenceHeapI64                                  i64     524288     3.06     3.29     3.02     1.85
-bench::sequence_heap::SequenceHeapI64                                  i64    1048576     3.09     3.33     3.07     1.85
-bench::sequence_heap::SequenceHeapI64                                  i64    2097152     3.14     3.32     3.07     1.82
-bench::sequence_heap::SequenceHeapI64                                  i64    4194304     3.21     3.26     3.13     1.78
-bench::sequence_heap::SequenceHeapI64                                  i64    8388608     3.16     3.33     3.17     1.81
-bench::sequence_heap::SequenceHeapI64                                  i64   16777216     3.28     3.33     3.17     1.80
-bench::sequence_heap::SequenceHeapI64                                  i64   33554432     3.28     3.35     3.22     1.80
-bench::s3q::S3qHeapI64                                                 i64       1024     2.39     1.72     1.96     2.17
-bench::s3q::S3qHeapI64                                                 i64       2048     2.31     1.58     1.90     2.06
-bench::s3q::S3qHeapI64                                                 i64       4096     2.26     1.75     1.93     1.92
-bench::s3q::S3qHeapI64                                                 i64       8192     2.05     1.66     1.73     1.74
-bench::s3q::S3qHeapI64                                                 i64      16384     1.81     1.53     1.65     1.64
-bench::s3q::S3qHeapI64                                                 i64      32768     1.66     1.45     1.54     1.49
-bench::s3q::S3qHeapI64                                                 i64      65536     1.55     1.41     1.43     1.39
-bench::s3q::S3qHeapI64                                                 i64     131072     1.46     1.57     1.44     1.33
-bench::s3q::S3qHeapI64                                                 i64     262144     1.55     1.53     1.45     1.29
-bench::s3q::S3qHeapI64                                                 i64     524288     1.54     1.49     1.45     1.25
-bench::s3q::S3qHeapI64                                                 i64    1048576     1.60     1.51     1.45     1.37
-bench::s3q::S3qHeapI64                                                 i64    2097152     1.50     1.54     1.46     1.18
-bench::s3q::S3qHeapI64                                                 i64    4194304     1.67     1.87     1.52     1.19
-bench::s3q::S3qHeapI64                                                 i64    8388608     1.61     1.73     1.63     1.15
-bench::s3q::S3qHeapI64                                                 i64   16777216     1.77     1.67     1.66     1.19
-bench::s3q::S3qHeapI64                                                 i64   33554432     1.87     1.72     1.66     1.26
-bench::original_quickheap::OriginalQuickHeapI64                        i64       1024     3.66     3.95     4.03     4.09
-bench::original_quickheap::OriginalQuickHeapI64                        i64       2048     3.30     3.63     3.63     3.75
-bench::original_quickheap::OriginalQuickHeapI64                        i64       4096     3.10     3.51     3.48     3.54
-bench::original_quickheap::OriginalQuickHeapI64                        i64       8192     3.01     3.39     3.19     3.40
-bench::original_quickheap::OriginalQuickHeapI64                        i64      16384     2.94     3.27     3.20     3.28
-bench::original_quickheap::OriginalQuickHeapI64                        i64      32768     2.84     3.20     3.09     3.15
-bench::original_quickheap::OriginalQuickHeapI64                        i64      65536     2.87     3.15     3.11     3.11
-bench::original_quickheap::OriginalQuickHeapI64                        i64     131072     2.77     3.06     2.95     2.90
-bench::original_quickheap::OriginalQuickHeapI64                        i64     262144     2.71     3.05     2.91     2.88
-bench::original_quickheap::OriginalQuickHeapI64                        i64     524288     2.68     3.03     2.89     2.81
-bench::original_quickheap::OriginalQuickHeapI64                        i64    1048576     2.66     3.01     2.89     2.80
-bench::original_quickheap::OriginalQuickHeapI64                        i64    2097152     2.65     2.97     2.88     2.79
-bench::original_quickheap::OriginalQuickHeapI64                        i64    4194304     2.71     2.95     2.82     2.75
-bench::original_quickheap::OriginalQuickHeapI64                        i64    8388608     2.69     2.97     2.85     2.69
-bench::original_quickheap::OriginalQuickHeapI64                        i64   16777216     2.67     2.93     2.81     2.64
-bench::original_quickheap::OriginalQuickHeapI64                        i64   33554432     2.71     2.91     2.84     2.69
-bench::radix_heap::RadixHeapI64                                        i64       1024     3.78     3.24     3.47
-bench::radix_heap::RadixHeapI64                                        i64       2048     3.50     3.00     3.15
-bench::radix_heap::RadixHeapI64                                        i64       4096     3.24     2.81     2.97
-bench::radix_heap::RadixHeapI64                                        i64       8192     2.97     2.66     2.75
-bench::radix_heap::RadixHeapI64                                        i64      16384     2.81     2.53     2.61
-bench::radix_heap::RadixHeapI64                                        i64      32768     2.66     2.36     2.44
-bench::radix_heap::RadixHeapI64                                        i64      65536     2.56     2.29     2.31
-bench::radix_heap::RadixHeapI64                                        i64     131072     2.39     2.21     2.23
-bench::radix_heap::RadixHeapI64                                        i64     262144     2.31     2.14     2.15
-bench::radix_heap::RadixHeapI64                                        i64     524288     2.22     2.05     2.05
-bench::radix_heap::RadixHeapI64                                        i64    1048576     2.16     2.00     2.01
-bench::radix_heap::RadixHeapI64                                        i64    2097152     2.10     1.97     1.95
-bench::radix_heap::RadixHeapI64                                        i64    4194304     2.11     1.94     1.94
-bench::radix_heap::RadixHeapI64                                        i64    8388608     2.03     1.91     1.93
-bench::radix_heap::RadixHeapI64                                        i64   16777216     2.06     1.84     1.92
-bench::radix_heap::RadixHeapI64                                        i64   33554432     2.06     1.81     1.88
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64       1024     2.23     1.99     1.92     2.06
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64       2048     2.17     1.91     2.03     2.00
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64       4096     2.10     1.88     1.80     1.98
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64       8192     2.10     1.95     1.81     1.96
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64      16384     2.03     2.05     1.81     1.97
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64      32768     2.08     1.87     1.82     1.97
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64      65536     2.04     1.74     1.79     2.00
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64     131072     2.01     1.95     1.83     1.93
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64     262144     2.11     2.20     1.95     2.00
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64     524288     2.32     2.72     2.18     2.12
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64    1048576     2.75     3.55     2.82     2.67
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64    2097152     5.71     5.51     3.17     2.70
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64    4194304     4.70     7.13     4.35     3.47
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64    8388608     7.08    11.72     6.59     4.52
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64   16777216     9.89    16.12     9.66     6.66
-alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64   33554432    13.34    18.88    12.25     7.85
-orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64       1024     1.73     1.72     1.46     2.44
-orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64       2048     1.59     1.45     1.50     2.14
-orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64       4096     1.48     1.28     1.38     1.98
-orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64       8192     1.54     1.58     1.35     2.00
-orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64      16384     1.51     1.46     1.42     1.98
-orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64      32768     1.46     1.36     1.38     1.90
-orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64      65536     1.51     1.68     1.43     1.90
-orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64     131072     1.59     1.64     1.54     1.91
-orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64     262144     1.60     1.58     1.56     1.87
-orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64     524288     1.70     2.05     1.66     1.91
-orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64    1048576     1.92     2.33     1.92     2.00
-orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64    2097152     2.13     2.65     2.17     2.09
-orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64    4194304     2.85     4.42     2.79     2.43
-orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64    8388608     4.15     6.66     4.19     2.99
-orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64   16777216     5.78     8.58     5.89     3.66
-orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64   33554432     7.51    10.78     7.61     4.35
-weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64       1024     4.66     4.75     4.80     5.09
-weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64       2048     4.52     4.65     4.81     4.90
-weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64       4096     4.42     4.54     4.76     4.68
-weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64       8192     4.32     4.46     4.68     4.53
-weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64      16384     4.27     4.43     4.63     4.38
-weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64      32768     4.28     4.49     4.66     4.21
-weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64      65536     4.32     4.56     4.71     4.11
-weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64     131072     4.39     4.73     4.72     4.05
-weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64     262144     4.53     5.13     4.86     4.08
-weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64     524288     4.80     5.47     5.16     4.17
-weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64    1048576     5.20     5.99     5.47     4.26
-weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64    2097152     5.97     6.83     6.13     4.59
-weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64    4194304     7.20     8.68     7.07     4.96
-weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64    8388608     8.96    10.79     8.63     5.65
-weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64   16777216    10.89    13.83    10.64     6.55
-weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64   33554432    13.56    18.51    13.50     7.78
+quickheap::SimdQuickHeap<i32>                                          i32       1024     1.68     1.47     1.71     1.43
+quickheap::SimdQuickHeap<i32>                                          i32       2048     1.24     1.38     1.58     1.31
+quickheap::SimdQuickHeap<i32>                                          i32       4096     1.15     1.23     1.34     1.17
+quickheap::SimdQuickHeap<i32>                                          i32       8192     1.08     6.80     1.26     1.08
+quickheap::SimdQuickHeap<i32>                                          i32      16384     0.98     1.14     1.17     1.00
+quickheap::SimdQuickHeap<i32>                                          i32      32768     0.92     1.07     1.14     0.94
+quickheap::SimdQuickHeap<i32>                                          i32      65536     0.87     1.02     1.07     0.89
+quickheap::SimdQuickHeap<i32>                                          i32     131072     0.83     0.98     1.03     0.85
+quickheap::SimdQuickHeap<i32>                                          i32     262144     0.80     0.94     0.99     0.81
+quickheap::SimdQuickHeap<i32>                                          i32     524288     0.77     0.90     0.95     0.77
+quickheap::SimdQuickHeap<i32>                                          i32    1048576     0.75     0.88     0.96     0.77
+quickheap::SimdQuickHeap<i32>                                          i32    2097152     0.77     0.88     0.92     0.74
+quickheap::SimdQuickHeap<i32>                                          i32    4194304     0.82     0.87     0.95     0.78
+quickheap::SimdQuickHeap<i32>                                          i32    8388608     0.83     0.87     0.94     0.75
+quickheap::SimdQuickHeap<i32>                                          i32   16777216     0.84     0.86     0.92     0.71
+quickheap::SimdQuickHeap<i32>                                          i32   33554432     0.82     0.82     0.89     0.69
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32       1024     1.35     1.11     1.25     1.08
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32       2048     0.99     0.98     1.10     0.96
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32       4096     0.92     0.94     1.05     0.86
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32       8192     0.81     0.85     0.99     0.79
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32      16384     0.76     0.80     0.90     0.72
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32      32768     0.70     0.75     0.85     0.67
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32      65536     0.66     0.72     0.81     0.64
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32     131072     0.63     0.68     0.77     0.60
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32     262144     0.61     0.66     0.75     0.57
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32     524288     0.59     0.64     0.71     0.54
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32    1048576     0.57     0.63     0.69     0.53
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32    2097152     0.56     0.61     0.69     0.51
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32    4194304     0.56     0.62     0.68     0.50
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32    8388608     0.64     0.63     0.71     0.50
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32   16777216     0.63     0.62     0.70     0.50
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32   33554432     0.64     0.63     0.71     0.49
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32       1024     1.37     1.02     1.32     1.06
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32       2048     0.95     0.91     1.07     0.90
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32       4096     0.80     0.85     1.01     0.82
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32       8192     0.71     0.76     0.91     0.76
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32      16384     0.67     0.72     0.86     0.68
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32      32768     0.63     0.69     0.79     0.64
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32      65536     0.60     0.66     0.77     0.61
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32     131072     0.57     0.64     0.73     0.59
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32     262144     0.56     0.61     0.71     0.55
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32     524288     0.56     0.60     0.69     0.53
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32    1048576     0.54     0.61     0.67     0.52
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32    2097152     0.55     0.56     0.63     0.48
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32    4194304     0.51     0.57     0.68     0.50
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32    8388608     0.64     0.58     0.67     0.48
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32   16777216     0.58     0.57     0.65     0.48
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32   33554432     0.59     0.58     0.65     0.46
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32       1024     1.35     1.04     1.22     1.04
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32       2048     0.94     0.93     1.11     0.91
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32       4096     0.84     0.83     1.01     0.82
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32       8192     0.75     0.78     0.94     0.75
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32      16384     0.70     0.74     0.84     0.70
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32      32768     0.65     0.70     0.82     0.66
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32      65536     0.61     0.67     0.76     0.62
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32     131072     0.58     0.64     0.73     0.58
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32     262144     0.56     0.61     0.71     0.55
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32     524288     0.57     0.61     0.68     0.53
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32    1048576     0.53     0.59     0.66     0.51
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32    2097152     0.52     0.59     0.66     0.49
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32    4194304     0.54     0.60     0.65     0.49
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32    8388608     0.60     0.59     0.68     0.49
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32   16777216     0.59     0.59     0.66     0.48
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32   33554432     0.60     0.57     0.65     0.47
+bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32       1024    11.26    10.83    10.35     8.33
+bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32       2048    10.11    10.23     9.92     7.75
+bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32       4096     9.50     9.59     9.33     7.28
+bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32       8192     9.12     9.15     8.90     6.82
+bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32      16384     8.59     8.74     8.53     6.43
+bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32      32768     8.25     8.35     8.16     6.08
+bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32      65536     7.91     8.03     7.84     5.82
+bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32     131072     7.70     7.80     7.61     5.54
+bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32     262144     7.43     7.51     7.40     5.30
+bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32     524288     7.15     7.32     7.18     5.13
+bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32    1048576     6.99     7.11     6.94     4.98
+bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32    2097152     6.82     6.92     6.81     4.84
+bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32    4194304     6.72     6.80     6.65     4.64
+bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32    8388608     6.66     6.75     6.54     4.55
+bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32   16777216     6.56     6.63     6.49     4.40
+bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32   33554432     6.51     6.47     6.35     4.31
+quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32       1024     1.69     1.55     1.70     1.73
+quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32       2048     1.40     1.44     1.55     1.56
+quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32       4096     1.24     1.35     1.41     1.41
+quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32       8192     1.12     1.26     1.32     1.28
+quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32      16384     1.03     1.17     1.24     1.17
+quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32      32768     0.99     1.10     1.18     1.09
+quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32      65536     0.93     1.06     1.12     1.05
+quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32     131072     0.88     1.02     1.06     1.01
+quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32     262144     0.85     0.97     1.01     0.93
+quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32     524288     0.86     0.93     0.97     0.92
+quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32    1048576     0.80     0.97     0.95     0.87
+quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32    2097152     0.78     0.92     0.94     0.85
+quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32    4194304     0.79     0.93     0.92     0.82
+quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32    8388608     0.87     0.91     0.94     0.80
+quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32   16777216     0.85     0.88     0.93     0.80
+quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32   33554432     0.85     0.86     0.90     0.75
+bench::sequence_heap::SequenceHeapI32                                  i32       1024     2.40     2.66     2.22     2.18
+bench::sequence_heap::SequenceHeapI32                                  i32       2048     2.32     2.82     2.33     2.11
+bench::sequence_heap::SequenceHeapI32                                  i32       4096     2.44     2.82     2.43     1.90
+bench::sequence_heap::SequenceHeapI32                                  i32       8192     2.57     2.83     2.52     1.84
+bench::sequence_heap::SequenceHeapI32                                  i32      16384     2.63     2.84     2.60     1.81
+bench::sequence_heap::SequenceHeapI32                                  i32      32768     2.65     2.82     2.61     1.76
+bench::sequence_heap::SequenceHeapI32                                  i32      65536     2.65     2.78     2.59     1.71
+bench::sequence_heap::SequenceHeapI32                                  i32     131072     2.61     2.89     2.64     1.66
+bench::sequence_heap::SequenceHeapI32                                  i32     262144     2.72     2.91     2.68     1.66
+bench::sequence_heap::SequenceHeapI32                                  i32     524288     2.77     2.93     2.73     1.65
+bench::sequence_heap::SequenceHeapI32                                  i32    1048576     2.80     2.95     2.75     1.64
+bench::sequence_heap::SequenceHeapI32                                  i32    2097152     2.82     2.92     2.75     1.60
+bench::sequence_heap::SequenceHeapI32                                  i32    4194304     2.81     2.91     2.75     1.59
+bench::sequence_heap::SequenceHeapI32                                  i32    8388608     2.84     2.98     2.81     1.56
+bench::sequence_heap::SequenceHeapI32                                  i32   16777216     2.93     2.97     2.83     1.58
+bench::sequence_heap::SequenceHeapI32                                  i32   33554432     2.93     2.94     2.84     1.56
+bench::s3q::S3qHeapI32                                                 i32       1024     2.39     1.72     2.14     2.25
+bench::s3q::S3qHeapI32                                                 i32       2048     2.29     1.60     1.89     2.05
+bench::s3q::S3qHeapI32                                                 i32       4096     2.17     1.72     1.88     1.89
+bench::s3q::S3qHeapI32                                                 i32       8192     1.98     1.63     1.65     1.73
+bench::s3q::S3qHeapI32                                                 i32      16384     1.71     1.45     1.57     1.59
+bench::s3q::S3qHeapI32                                                 i32      32768     1.60     1.37     1.48     1.47
+bench::s3q::S3qHeapI32                                                 i32      65536     1.48     1.35     1.39     1.35
+bench::s3q::S3qHeapI32                                                 i32     131072     1.43     1.60     1.43     1.27
+bench::s3q::S3qHeapI32                                                 i32     262144     1.49     1.57     1.41     1.23
+bench::s3q::S3qHeapI32                                                 i32     524288     1.46     1.46     1.38     1.21
+bench::s3q::S3qHeapI32                                                 i32    1048576     1.51     1.49     1.43     1.20
+bench::s3q::S3qHeapI32                                                 i32    2097152     1.51     1.49     1.46     1.12
+bench::s3q::S3qHeapI32                                                 i32    4194304     1.54     1.69     1.46     1.14
+bench::s3q::S3qHeapI32                                                 i32    8388608     1.47     1.56     1.50     1.10
+bench::s3q::S3qHeapI32                                                 i32   16777216     1.51     1.53     1.45     1.10
+bench::s3q::S3qHeapI32                                                 i32   33554432     1.58     1.58     1.54     1.12
+bench::original_quickheap::OriginalQuickHeapI32                        i32       1024     3.66     3.94     3.96     4.16
+bench::original_quickheap::OriginalQuickHeapI32                        i32       2048     3.35     3.81     3.73     3.92
+bench::original_quickheap::OriginalQuickHeapI32                        i32       4096     3.18     3.63     3.47     3.68
+bench::original_quickheap::OriginalQuickHeapI32                        i32       8192     3.14     3.44     3.33     3.50
+bench::original_quickheap::OriginalQuickHeapI32                        i32      16384     3.01     3.37     3.24     3.33
+bench::original_quickheap::OriginalQuickHeapI32                        i32      32768     2.99     3.31     3.14     3.19
+bench::original_quickheap::OriginalQuickHeapI32                        i32      65536     2.86     3.25     3.22     3.06
+bench::original_quickheap::OriginalQuickHeapI32                        i32     131072     2.81     3.13     3.01     3.02
+bench::original_quickheap::OriginalQuickHeapI32                        i32     262144     2.76     3.10     2.96     2.98
+bench::original_quickheap::OriginalQuickHeapI32                        i32     524288     2.74     3.05     2.87     2.88
+bench::original_quickheap::OriginalQuickHeapI32                        i32    1048576     2.71     3.01     2.91     2.88
+bench::original_quickheap::OriginalQuickHeapI32                        i32    2097152     2.68     3.01     2.91     2.74
+bench::original_quickheap::OriginalQuickHeapI32                        i32    4194304     2.66     2.95     2.84     2.71
+bench::original_quickheap::OriginalQuickHeapI32                        i32    8388608     2.65     2.91     2.82     2.64
+bench::original_quickheap::OriginalQuickHeapI32                        i32   16777216     2.63     2.85     2.77     2.57
+bench::original_quickheap::OriginalQuickHeapI32                        i32   33554432     2.64     2.75     2.75     2.59
+bench::radix_heap::RadixHeapI32                                        i32       1024     3.00     2.51     2.76
+bench::radix_heap::RadixHeapI32                                        i32       2048     2.68     2.42     2.55
+bench::radix_heap::RadixHeapI32                                        i32       4096     2.50     2.34     2.43
+bench::radix_heap::RadixHeapI32                                        i32       8192     2.36     2.24     2.30
+bench::radix_heap::RadixHeapI32                                        i32      16384     2.28     2.11     2.17
+bench::radix_heap::RadixHeapI32                                        i32      32768     2.13     2.03     2.06
+bench::radix_heap::RadixHeapI32                                        i32      65536     2.02     1.92     1.96
+bench::radix_heap::RadixHeapI32                                        i32     131072     1.93     1.84     1.86
+bench::radix_heap::RadixHeapI32                                        i32     262144     1.92     1.78     1.79
+bench::radix_heap::RadixHeapI32                                        i32     524288     1.84     1.73     1.73
+bench::radix_heap::RadixHeapI32                                        i32    1048576     1.77     1.67     1.66
+bench::radix_heap::RadixHeapI32                                        i32    2097152     1.72     1.61     1.61
+bench::radix_heap::RadixHeapI32                                        i32    4194304     1.66     1.58     1.54
+bench::radix_heap::RadixHeapI32                                        i32    8388608     1.65     1.47     1.52
+bench::radix_heap::RadixHeapI32                                        i32   16777216     1.61     1.31     1.42
+bench::radix_heap::RadixHeapI32                                        i32   33554432     1.62     1.15     1.31
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32       1024     2.19     1.99     2.10     2.03
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32       2048     2.17     1.91     1.86     2.08
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32       4096     2.11     1.87     1.80     1.96
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32       8192     2.04     1.86     1.77     1.93
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32      16384     1.93     1.39     1.73     1.91
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32      32768     1.80     1.52     1.64     1.86
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32      65536     1.72     1.49     1.57     1.80
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32     131072     1.72     1.63     1.61     1.81
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32     262144     1.81     1.82     1.71     1.84
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32     524288     1.94     2.03     1.84     1.92
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32    1048576     2.14     2.48     2.04     2.05
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32    2097152     2.55     3.25     2.38     2.26
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32    4194304     3.22     4.13     2.98     2.61
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32    8388608     4.03     5.84     3.91     3.25
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32   16777216     5.89     9.45     5.46     4.16
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32   33554432     8.52    13.30     7.91     5.61
+orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32       1024     1.69     1.71     1.46     2.25
+orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32       2048     1.63     1.45     1.48     2.16
+orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32       4096     1.45     1.26     1.36     1.93
+orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32       8192     1.53     1.55     1.32     1.98
+orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32      16384     1.46     1.43     1.39     1.97
+orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32      32768     1.42     1.31     1.35     1.86
+orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32      65536     1.42     1.59     1.35     1.85
+orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32     131072     1.49     1.53     1.45     1.85
+orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32     262144     1.50     1.47     1.46     1.81
+orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32     524288     1.56     1.79     1.52     1.83
+orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32    1048576     1.67     1.86     1.66     1.87
+orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32    2097152     1.78     1.97     1.75     1.93
+orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32    4194304     1.99     2.79     2.03     2.05
+orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32    8388608     2.65     4.61     2.87     2.32
+orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32   16777216     3.80     5.99     3.95     2.89
+orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32   33554432     5.20     8.14     5.46     3.58
+weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32       1024     4.59     4.78     4.87     4.99
+weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32       2048     4.99     4.60     4.69     4.82
+weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32       4096     4.39     4.43     4.65     4.61
+weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32       8192     4.28     4.40     4.59     4.48
+weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32      16384     4.25     4.36     4.58     4.42
+weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32      32768     4.22     4.37     4.56     4.25
+weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32      65536     4.28     4.44     4.58     4.13
+weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32     131072     4.33     4.77     4.60     4.06
+weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32     262144     4.47     4.87     4.74     4.05
+weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32     524288     4.63     5.09     4.88     4.07
+weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32    1048576     5.01     5.56     5.21     4.15
+weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32    2097152     5.63     6.47     5.75     4.33
+weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32    4194304     6.49     7.50     6.59     4.72
+weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32    8388608     7.85     9.68     7.87     5.22
+weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32   16777216     9.80    12.94     9.89     6.11
+weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32   33554432    12.79    17.71    12.55     7.30
+quickheap::SimdQuickHeap<i64>                                          i64       1024     2.05     1.68     1.77     1.54
+quickheap::SimdQuickHeap<i64>                                          i64       2048     1.37     1.52     1.61     1.40
+quickheap::SimdQuickHeap<i64>                                          i64       4096     1.26     1.44     1.50     1.26
+quickheap::SimdQuickHeap<i64>                                          i64       8192     1.16     1.34     1.41     1.17
+quickheap::SimdQuickHeap<i64>                                          i64      16384     1.09     1.24     1.34     1.10
+quickheap::SimdQuickHeap<i64>                                          i64      32768     1.03     1.20     1.26     1.04
+quickheap::SimdQuickHeap<i64>                                          i64      65536     0.98     1.16     1.21     0.99
+quickheap::SimdQuickHeap<i64>                                          i64     131072     0.94     1.13     1.17     0.96
+quickheap::SimdQuickHeap<i64>                                          i64     262144     0.95     1.10     1.13     0.93
+quickheap::SimdQuickHeap<i64>                                          i64     524288     0.90     1.07     1.11     0.89
+quickheap::SimdQuickHeap<i64>                                          i64    1048576     0.96     1.06     1.09     0.93
+quickheap::SimdQuickHeap<i64>                                          i64    2097152     0.93     1.11     1.10     0.92
+quickheap::SimdQuickHeap<i64>                                          i64    4194304     1.05     1.10     1.17     0.98
+quickheap::SimdQuickHeap<i64>                                          i64    8388608     1.13     1.12     1.16     0.98
+quickheap::SimdQuickHeap<i64>                                          i64   16777216     1.14     1.11     1.15     0.99
+quickheap::SimdQuickHeap<i64>                                          i64   33554432     1.11     1.10     1.17     0.98
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64       1024     1.53     1.16     1.42     1.14
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64       2048     1.10     1.06     1.25     1.03
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64       4096     0.98     1.01     1.16     0.94
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64       8192     0.89     0.94     1.13     0.84
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64      16384     0.86     0.89     1.00     0.79
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64      32768     0.80     0.86     0.97     0.76
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64      65536     0.76     0.82     0.91     0.71
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64     131072     0.73     0.80     0.89     0.67
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64     262144     0.73     0.77     0.86     0.63
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64     524288     0.69     0.76     0.84     0.60
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64    1048576     0.71     0.75     0.84     0.60
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64    2097152     0.89     0.79     0.84     0.60
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64    4194304     0.89     0.80     0.87     0.59
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64    8388608     0.88     0.80     0.91     0.62
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64   16777216     0.88     0.80     0.89     0.61
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64   33554432     0.90     0.79     0.89     0.59
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64       1024     1.57     1.11     1.41     1.22
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64       2048     1.02     1.00     1.24     1.00
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64       4096     0.94     0.95     1.15     0.90
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64       8192     0.85     0.90     1.07     0.84
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64      16384     0.79     0.84     0.98     0.76
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64      32768     0.75     0.82     0.94     0.72
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64      65536     0.71     0.78     0.89     0.71
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64     131072     0.69     0.76     0.86     0.65
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64     262144     0.68     0.73     0.84     0.64
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64     524288     0.65     0.73     0.81     0.62
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64    1048576     0.68     0.72     0.80     0.59
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64    2097152     0.67     0.77     0.82     0.59
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64    4194304     0.86     0.76     0.84     0.57
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64    8388608     0.85     0.76     0.87     0.61
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64   16777216     0.90     0.77     0.87     0.59
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64   33554432     0.88     0.77     0.87     0.58
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64       1024     1.60     1.12     1.42     1.17
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64       2048     1.01     1.03     1.25     1.03
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64       4096     0.93     0.97     1.14     0.91
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64       8192     0.86     0.92     1.04     0.85
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64      16384     0.81     0.85     0.98     0.78
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64      32768     0.75     0.81     0.93     0.73
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64      65536     0.72     0.78     0.91     0.70
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64     131072     0.69     0.76     0.85     0.66
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64     262144     0.69     0.74     0.83     0.62
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64     524288     0.65     0.72     0.81     0.61
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64    1048576     0.68     0.73     0.79     0.59
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64    2097152     0.69     0.78     0.81     0.59
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64    4194304     0.89     0.77     0.85     0.60
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64    8388608     0.88     0.77     0.86     0.60
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64   16777216     0.85     0.78     0.89     0.61
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64   33554432     0.90     0.78     0.86     0.60
+bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64       1024    11.60    11.41    10.74     8.54
+bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64       2048    10.28    10.65    10.43     7.90
+bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64       4096     9.72    10.05     9.79     7.51
+bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64       8192     9.25     9.52     9.22     6.96
+bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64      16384     8.88     9.14     8.78     6.54
+bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64      32768     8.40     8.72     8.42     6.19
+bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64      65536     8.17     8.37     8.10     5.91
+bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64     131072     7.85     8.10     7.80     5.66
+bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64     262144     7.61     7.85     7.57     5.46
+bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64     524288     7.47     7.67     7.35     5.26
+bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64    1048576     7.27     7.55     7.21     5.07
+bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64    2097152     7.14     7.41     7.07     4.94
+bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64    4194304     7.19     7.47     6.96     4.83
+bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64    8388608     7.12     7.34     6.87     4.66
+bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64   16777216     7.01     7.21     6.80     4.59
+bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64   33554432     7.01     7.17     6.79     4.54
+quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64       1024     1.97     1.70     1.83     1.77
+quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64       2048     1.51     1.63     1.67     1.61
+quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64       4096     1.37     1.49     1.63     1.45
+quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64       8192     1.25     1.38     1.49     1.44
+quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64      16384     1.17     1.32     1.41     1.31
+quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64      32768     1.11     1.27     1.34     1.21
+quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64      65536     1.06     1.21     1.28     1.13
+quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64     131072     1.03     1.17     1.23     1.09
+quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64     262144     1.01     1.13     1.18     1.05
+quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64     524288     0.97     1.12     1.17     1.02
+quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64    1048576     1.02     1.11     1.14     1.06
+quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64    2097152     1.17     1.15     1.15     1.03
+quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64    4194304     1.15     1.14     1.22     1.08
+quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64    8388608     1.16     1.15     1.22     1.08
+quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64   16777216     1.21     1.17     1.22     1.06
+quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64   33554432     1.21     1.14     1.19     1.06
+bench::sequence_heap::SequenceHeapI64                                  i64       1024     2.86     2.95     2.59     2.25
+bench::sequence_heap::SequenceHeapI64                                  i64       2048     2.55     3.11     2.61     2.13
+bench::sequence_heap::SequenceHeapI64                                  i64       4096     2.68     3.11     2.71     2.12
+bench::sequence_heap::SequenceHeapI64                                  i64       8192     2.80     3.12     2.85     2.09
+bench::sequence_heap::SequenceHeapI64                                  i64      16384     2.89     3.16     2.91     2.03
+bench::sequence_heap::SequenceHeapI64                                  i64      32768     2.92     3.10     2.87     1.95
+bench::sequence_heap::SequenceHeapI64                                  i64      65536     2.96     3.06     2.84     1.90
+bench::sequence_heap::SequenceHeapI64                                  i64     131072     2.87     3.18     2.90     1.84
+bench::sequence_heap::SequenceHeapI64                                  i64     262144     3.00     3.20     2.96     1.85
+bench::sequence_heap::SequenceHeapI64                                  i64     524288     3.03     3.26     3.02     1.84
+bench::sequence_heap::SequenceHeapI64                                  i64    1048576     3.07     3.28     3.05     1.82
+bench::sequence_heap::SequenceHeapI64                                  i64    2097152     3.10     3.30     3.05     1.81
+bench::sequence_heap::SequenceHeapI64                                  i64    4194304     3.20     3.25     3.09     1.78
+bench::sequence_heap::SequenceHeapI64                                  i64    8388608     3.16     3.32     3.15     1.78
+bench::sequence_heap::SequenceHeapI64                                  i64   16777216     3.28     3.33     3.18     1.80
+bench::sequence_heap::SequenceHeapI64                                  i64   33554432     3.29     3.33     3.21     1.80
+bench::s3q::S3qHeapI64                                                 i64       1024     2.41     1.74     1.97     2.19
+bench::s3q::S3qHeapI64                                                 i64       2048     2.29     1.61     1.87     2.08
+bench::s3q::S3qHeapI64                                                 i64       4096     2.21     1.71     1.88     1.93
+bench::s3q::S3qHeapI64                                                 i64       8192     2.02     1.64     1.68     1.75
+bench::s3q::S3qHeapI64                                                 i64      16384     1.79     1.48     1.58     1.60
+bench::s3q::S3qHeapI64                                                 i64      32768     1.62     1.43     1.51     1.50
+bench::s3q::S3qHeapI64                                                 i64      65536     1.50     1.38     1.43     1.37
+bench::s3q::S3qHeapI64                                                 i64     131072     1.45     1.58     1.41     1.29
+bench::s3q::S3qHeapI64                                                 i64     262144     1.59     1.53     1.47     1.29
+bench::s3q::S3qHeapI64                                                 i64     524288     1.54     1.49     1.50     1.24
+bench::s3q::S3qHeapI64                                                 i64    1048576     1.54     1.54     1.49     1.22
+bench::s3q::S3qHeapI64                                                 i64    2097152     1.57     1.54     1.49     1.19
+bench::s3q::S3qHeapI64                                                 i64    4194304     1.63     1.89     1.53     1.19
+bench::s3q::S3qHeapI64                                                 i64    8388608     1.66     1.74     1.71     1.16
+bench::s3q::S3qHeapI64                                                 i64   16777216     1.77     1.67     1.67     1.20
+bench::s3q::S3qHeapI64                                                 i64   33554432     1.94     1.76     1.67     1.21
+bench::original_quickheap::OriginalQuickHeapI64                        i64       1024     3.58     3.95     3.84     4.13
+bench::original_quickheap::OriginalQuickHeapI64                        i64       2048     3.37     3.69     3.60     3.82
+bench::original_quickheap::OriginalQuickHeapI64                        i64       4096     3.14     3.58     3.39     3.68
+bench::original_quickheap::OriginalQuickHeapI64                        i64       8192     3.02     3.42     3.29     3.48
+bench::original_quickheap::OriginalQuickHeapI64                        i64      16384     3.00     3.32     3.31     3.39
+bench::original_quickheap::OriginalQuickHeapI64                        i64      32768     2.87     3.21     3.17     3.21
+bench::original_quickheap::OriginalQuickHeapI64                        i64      65536     2.82     3.19     3.04     3.09
+bench::original_quickheap::OriginalQuickHeapI64                        i64     131072     2.76     3.15     3.04     2.96
+bench::original_quickheap::OriginalQuickHeapI64                        i64     262144     2.71     3.06     2.95     2.86
+bench::original_quickheap::OriginalQuickHeapI64                        i64     524288     2.70     3.06     2.97     2.86
+bench::original_quickheap::OriginalQuickHeapI64                        i64    1048576     2.68     3.05     2.91     2.87
+bench::original_quickheap::OriginalQuickHeapI64                        i64    2097152     2.72     3.01     2.98     2.81
+bench::original_quickheap::OriginalQuickHeapI64                        i64    4194304     2.71     2.99     2.95     2.75
+bench::original_quickheap::OriginalQuickHeapI64                        i64    8388608     2.72     2.99     2.84     2.75
+bench::original_quickheap::OriginalQuickHeapI64                        i64   16777216     2.71     2.97     2.84     2.73
+bench::original_quickheap::OriginalQuickHeapI64                        i64   33554432     2.72     2.92     2.91     2.73
+bench::radix_heap::RadixHeapI64                                        i64       1024     3.78     3.19     3.54
+bench::radix_heap::RadixHeapI64                                        i64       2048     3.42     2.93     3.07
+bench::radix_heap::RadixHeapI64                                        i64       4096     3.23     2.82     2.90
+bench::radix_heap::RadixHeapI64                                        i64       8192     3.09     2.65     2.70
+bench::radix_heap::RadixHeapI64                                        i64      16384     2.82     2.51     2.53
+bench::radix_heap::RadixHeapI64                                        i64      32768     2.64     2.35     2.43
+bench::radix_heap::RadixHeapI64                                        i64      65536     2.53     2.26     2.27
+bench::radix_heap::RadixHeapI64                                        i64     131072     2.43     2.18     2.18
+bench::radix_heap::RadixHeapI64                                        i64     262144     2.31     2.08     2.09
+bench::radix_heap::RadixHeapI64                                        i64     524288     2.25     2.05     2.02
+bench::radix_heap::RadixHeapI64                                        i64    1048576     2.19     1.97     1.94
+bench::radix_heap::RadixHeapI64                                        i64    2097152     2.12     1.94     1.89
+bench::radix_heap::RadixHeapI64                                        i64    4194304     2.12     1.92     1.87
+bench::radix_heap::RadixHeapI64                                        i64    8388608     2.04     1.87     1.89
+bench::radix_heap::RadixHeapI64                                        i64   16777216     2.07     1.83     1.87
+bench::radix_heap::RadixHeapI64                                        i64   33554432     2.05     1.78     1.85
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64       1024     2.20     2.00     1.93     2.05
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64       2048     2.34     1.92     1.85     2.18
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64       4096     2.10     1.89     1.80     1.98
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64       8192     2.09     1.91     1.80     1.94
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64      16384     2.08     2.05     1.79     1.96
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64      32768     2.06     1.98     1.78     1.95
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64      65536     2.09     1.84     1.78     1.93
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64     131072     2.03     2.04     1.84     1.95
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64     262144     2.14     2.31     1.98     2.00
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64     524288     2.34     2.73     2.20     2.12
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64    1048576     2.78     3.57     2.60     2.35
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64    2097152     3.43     4.60     3.20     2.77
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64    4194304     4.65     7.40     4.28     3.42
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64    8388608     6.95    12.80     7.03     4.56
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64   16777216    10.93    16.05    10.12     6.29
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64   33554432    14.59    19.76    12.67     8.81
+orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64       1024     1.68     1.73     1.46     2.46
+orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64       2048     1.60     1.48     1.49     2.11
+orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64       4096     1.51     1.27     1.37     1.99
+orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64       8192     1.45     1.61     1.34     2.04
+orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64      16384     1.48     1.49     1.44     1.99
+orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64      32768     1.45     1.36     1.39     1.88
+orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64      65536     1.48     1.69     1.42     1.90
+orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64     131072     1.58     1.65     1.53     1.93
+orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64     262144     1.59     1.58     1.55     1.89
+orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64     524288     1.71     2.08     1.64     1.94
+orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64    1048576     1.94     2.32     1.96     2.04
+orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64    2097152     2.10     2.46     2.14     2.13
+orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64    4194304     3.04     4.70     2.79     2.55
+orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64    8388608     4.26     7.40     4.85     3.33
+orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64   16777216     6.60     9.21     6.14     4.01
+orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64   33554432     8.25    11.61     8.70     4.55
+weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64       1024     4.50     4.63     4.85     5.27
+weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64       2048     4.44     4.52     4.80     4.94
+weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64       4096     4.32     4.41     4.69     4.78
+weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64       8192     4.34     4.31     4.58     4.54
+weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64      16384     4.18     4.32     4.54     4.43
+weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64      32768     4.28     4.43     4.58     4.24
+weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64      65536     4.33     4.51     4.60     4.15
+weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64     131072     4.43     4.69     4.67     4.10
+weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64     262144     4.54     5.02     4.82     4.12
+weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64     524288     4.77     5.36     5.07     4.16
+weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64    1048576     5.17     5.91     5.46     4.27
+weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64    2097152     5.95     6.92     6.09     4.53
+weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64    4194304     7.27     9.33     7.25     5.14
+weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64    8388608     9.76    11.08     8.78     5.87
+weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64   16777216    11.24    14.65    12.09     8.30
+weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64   33554432    14.31    18.75    13.37     7.74

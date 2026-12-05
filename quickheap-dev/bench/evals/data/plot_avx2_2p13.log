@@ -1,0 +1,26 @@
+quickheap::SimdQuickHeap<i32>                                          i32       8192     1.05     1.20     1.29     1.08
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i32       8192     0.81     0.86     0.98     0.79
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i32       8192     0.73     0.76     0.91     0.75
+quickheap::SimdQuickHeap<i32, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i32       8192     0.76     0.79     0.91     0.78
+bench::scalar_quickheap::ScalarQuickHeap<i32, 3, false, bench::scalar_quickheap::Search::LinearScan> i32       8192     8.95     9.18     8.89     6.80
+quickheap_dev::ConfigurableSimdQuickHeap<i32, quickheap_dev::buckets::vec_bucket::VecBucket<i32>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i32       8192     1.15     1.27     1.33     1.28
+bench::sequence_heap::SequenceHeapI32                                  i32       8192     2.56     2.83     2.53     1.92
+bench::s3q::S3qHeapI32                                                 i32       8192     1.99     1.53     1.68     1.72
+bench::original_quickheap::OriginalQuickHeapI32                        i32       8192     3.06     3.43     3.35     3.57
+bench::radix_heap::RadixHeapI32                                        i32       8192     2.28     2.22     2.36
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i32>>   i32       8192     1.96     1.85     1.76     1.94
+orx_priority_queue::dary::daryheap::DaryHeap<(), i32, 8>               i32       8192     1.52     1.56     1.37     2.02
+weakheap::WeakHeap<core::cmp::Reverse<i32>>                            i32       8192     4.28     4.36     4.58     4.47
+quickheap::SimdQuickHeap<i64>                                          i64       8192     1.16     1.32     1.40     1.18
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 201> i64       8192     0.89     0.92     1.09     0.86
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 217> i64       8192     0.85     0.87     1.03     0.83
+quickheap::SimdQuickHeap<i64, quickheap::simd::Avx2, quickheap::pivots::MedianOfM<3>, 219> i64       8192     0.86     0.88     1.04     0.84
+bench::scalar_quickheap::ScalarQuickHeap<i64, 3, false, bench::scalar_quickheap::Search::LinearScan> i64       8192     9.33     9.43     9.10     6.84
+quickheap_dev::ConfigurableSimdQuickHeap<i64, quickheap_dev::buckets::vec_bucket::VecBucket<i64>, quickheap_dev::buckets::block_partitioning::FlatPartitioning<quickheap::simd::Avx2>, quickheap::simd::Avx2, quickheap_dev::pivot_strategies::MedianOfM<3>, quickheap_dev::pivot_strategies::GeoMultiMedianOfM<2>, quickheap_dev::rebalancing_strategies::NoRebalancing, 16, 128, 128, true, false, 2, 512> i64       8192     1.25     1.38     1.48     1.38
+bench::sequence_heap::SequenceHeapI64                                  i64       8192     2.80     3.11     2.82     2.11
+bench::s3q::S3qHeapI64                                                 i64       8192     2.02     1.71     1.68     1.74
+bench::original_quickheap::OriginalQuickHeapI64                        i64       8192     3.03     3.40     3.32     3.48
+bench::radix_heap::RadixHeapI64                                        i64       8192     2.84     2.67     2.73
+alloc::collections::binary_heap::BinaryHeap<core::cmp::Reverse<i64>>   i64       8192     2.07     1.95     1.79     1.95
+orx_priority_queue::dary::daryheap::DaryHeap<(), i64, 8>               i64       8192     1.46     1.60     1.35     2.02
+weakheap::WeakHeap<core::cmp::Reverse<i64>>                            i64       8192     4.26     4.38     4.59     4.51
