@@ -233,17 +233,22 @@ impl<T: ElemT + Default, S: simd::SimdElem<T>, P: VecPivotStrategy<T>> SimdQuick
         let layer = &mut self.buckets[target_layer];
 
         if target_layer == self.pivots.len() && layer.len() < Self::N {
-            // Count the number of larger elements in the prefix and insert the new element after them.
-
-            let pos: usize;
-            if SIMD_INSERT {
-                pos = simd::insert_pos::<T, S>(layer, t);
-                debug_assert!(pos == layer.partition_point(|x| *x > t));
+            if layer.last().is_none_or(|&last| t < last) {
+                // The layer decreases, so `t` is its new minimum: append it.
+                layer.push(t);
             } else {
-                pos = layer.partition_point(|x| *x > t);
-            }
+                // Count the number of larger elements in the prefix and insert the new element after them.
 
-            layer.insert(pos, t);
+                let pos: usize;
+                if SIMD_INSERT {
+                    pos = simd::insert_pos::<T, S>(layer, t);
+                    debug_assert!(pos == layer.partition_point(|x| *x > t));
+                } else {
+                    pos = layer.partition_point(|x| *x > t);
+                }
+
+                layer.insert(pos, t);
+            }
         } else {
             layer.push(t);
         }
@@ -533,18 +538,24 @@ impl<T: ElemT + Debug, S: simd::SimdElem<T>> KvCore<T, S> {
         let value_layer = &mut self.values[target_layer];
 
         if target_layer == self.pivots.len() && key_layer.len() < Self::N {
-            // Count the number of larger elements in the prefix and insert the new element after them.
-
-            let pos: usize;
-            if SIMD_INSERT {
-                pos = simd::insert_pos::<T, S>(key_layer, key);
-                debug_assert!(pos == key_layer.partition_point(|x| *x > key));
+            if key_layer.last().is_none_or(|&last| key < last) {
+                // New minimum: append, as in `SimdQuickHeap::push`.
+                key_layer.push(key);
+                value_layer.push(value);
             } else {
-                pos = key_layer.partition_point(|x| *x > key);
-            }
+                // Count the number of larger elements in the prefix and insert the new element after them.
 
-            key_layer.insert(pos, key);
-            value_layer.insert(pos, value);
+                let pos: usize;
+                if SIMD_INSERT {
+                    pos = simd::insert_pos::<T, S>(key_layer, key);
+                    debug_assert!(pos == key_layer.partition_point(|x| *x > key));
+                } else {
+                    pos = key_layer.partition_point(|x| *x > key);
+                }
+
+                key_layer.insert(pos, key);
+                value_layer.insert(pos, value);
+            }
         } else {
             key_layer.push(key);
             value_layer.push(value);
